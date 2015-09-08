@@ -4,4 +4,5 @@
    * dnf install python-devel
    * dnf install sqlite-devel
    * pip install pysqlite
+* sudo ./setup.py install > sudo python2 ./setup.py install
 
