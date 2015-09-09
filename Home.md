@@ -6,3 +6,6 @@
    * pip install pysqlite
 * sudo ./setup.py install > sudo python2 ./setup.py install
 
+### development
+
+* Download w/ progress: http://stackoverflow.com/a/22776
