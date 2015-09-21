@@ -1,11 +1,7 @@
-### Notes on installation
-* Unlisted dependency: sqlite
-* on fedora 22 I had to
-   * dnf install python-devel
-   * dnf install sqlite-devel
-   * pip install pysqlite
-* sudo ./setup.py install > sudo python2 ./setup.py install
+# Poca
 
-### development
-
-* Download w/ progress: http://stackoverflow.com/a/22776
+1 Installation
+2 [Configuration](https://github.com/brokkr/poca/wiki/Configuration)
+3 Running
+4 Architecture
+5 Files
