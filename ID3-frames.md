@@ -4,7 +4,7 @@ The following  is a list of fields that can be used when overriding values in yo
 The list is copied from http://puddletag.sourceforge.net/source/id3.html and originally published under the Apache License v2 which is compatible with the project's GPLv3 license.
 
 |Field name    |ID3 Frame|
-|--------------|---------|
+|:-------------|:--------|
 |album         |TALB     |
 |albumartist   |TPE2     |
 |albumsortorder|TSOA     |
