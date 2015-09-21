@@ -3,12 +3,13 @@ The following  is a list of fields that can be used when overriding values in yo
 
 The list is taken from http://puddletag.sourceforge.net/source/id3.html and originally published under the Apache License v2.
 
-Field name|ID3 Frame
---------------------
-album|TALB
-albumartist|TPE2
+|Field name    |ID3 Frame|
+|--------------|---------|
+|album         |TALB     |
+|albumartist   |TPE2     |
+|albumsortorder|TSOA     |
 
-albumsortorder 	TSOA
+
 arranger 	TPE4
 artist 	TPE1
 audiodelay 	TDLY
