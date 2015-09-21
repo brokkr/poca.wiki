@@ -1,7 +1,7 @@
 # ID3 frames
-The following  is a list of fields that can be used when overriding values in your subscriptions. On the left is the name that should be used in the poca configuration and on the right the ID3 frame it refers to. The field names should be mostly selfexplanatory. 
+The following  is a list of fields that can be used when overriding values in your subscriptions by using the field names as elements under the **metadata** element in your **subscription** element. On the left is the name that should be used in the poca configuration and on the right the ID3 frame it refers to. The field names should be mostly selfexplanatory. 
 
-The list is taken from http://puddletag.sourceforge.net/source/id3.html and originally published under the Apache License v2.
+The list is copied from http://puddletag.sourceforge.net/source/id3.html and originally published under the Apache License v2 which is compatible with the project's GPLv3 license.
 
 |Field name    |ID3 Frame|
 |--------------|---------|
