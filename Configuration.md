@@ -10,7 +10,7 @@ The configuration file is created to be as self-explanatory as possible. It is d
 
 ## Settings
 Settings allows you to configure three aspects of how poca works:
-* base_directory: The directory that will contain the audio files. Under this directory poca will create a subdirectory for each subscription:
+* **base_directory**: The directory that will contain the audio files. Under this directory poca will create a subdirectory for each subscription:
 ```
     base_directory
         |--- subscription directory
@@ -57,12 +57,12 @@ And here is an example of a subscription to a news in French podcast:
     </metadata>
 </subscription>
 ```
+* **title**: Title of show/subscription. Used only to name the subscription subdirectory under the **base_directory**.
+* **url**: The address of the RSS feed of the podcast.
+* **max_mb**: The maximum number of megabytes (integer) to be allotted to the subscription. Only the most recent episodes will be downloaded and of those only those that can be fitted within the allotted space. E.g. if each episode takes up 7 Mb, a **max_mb** setting of 20 will cause the latest two episodes to be downloaded.
+* **metadata**: Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). Example: The 'Savage Love' podcast has 'The Stranger' as the value of the 'artist' field in the id3 header. 'The Stranger' is the publisher of the podcast but I prefer to have the name of the host - Dan Savage - as the 'artist'. This can be done by creating an 'artist' element for the subscription and giving it the value 'Dan Savage'. Or if your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion. A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page.
 
 
-
-
-
-The 'Savage Love' podcast for example has 'The Stranger' as the value of the 'artist' field in the id3 header. 'The Stranger' is the publisher of the podcast but if you prefer to have the name of the host - Dan Savage - as the 'artist', this can be done by creating an 'artist' value for that subscription (more below).
 
 
 
