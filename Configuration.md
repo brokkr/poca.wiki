@@ -34,6 +34,19 @@ In short, the advantage of using version 2.4 is that it allows for using utf8 en
 Each **subscription** is created as an element under the **subscriptions** element. The structure of a subscription element is as follows:
 ```
 <subscription>
+    <title>...</title>
+    <url>...</url>
+    <max_mb>...</max_mb>
+    <metadata>
+        <headerfield1>...</headerfield1>
+        <headerfield2>...</headerfield2>
+        <headerfield3>...</headerfield3>
+    </metadata>
+</subscription>
+```
+And here is an example of a subscription to a news in French podcast:
+```
+<subscription>
     <title>francais facile</title>
     <url>http://www.rfi.fr/radiofr/podcast/journalFrancaisFacile.xml</url>
     <max_mb>20</max_mb>
@@ -44,6 +57,7 @@ Each **subscription** is created as an element under the **subscriptions** eleme
     </metadata>
 </subscription>
 ```
+
 
 
 
