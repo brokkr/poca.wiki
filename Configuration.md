@@ -21,10 +21,10 @@ Settings allows you to configure three aspects of how poca works:
         |         |--- ...
     etc.
 ```
-* **metadata**: Metadata refers to the id3 headers of (mostly) mp3 files that contain information about such things as title, artist, album, genre etc. Poca allows for modifying the id3 header of the downloaded file by setting override values on a subscription basis. Within the 'settings' context metadata allows you to choose what format poca should use when writing id3 headers. Specifically it allows you to choose 
-    * What version of ID3 (**id3version**) should be used: **2.3** or **2.4**
-    * What encoding (**id3encoding**) should be used: **latin1**, **utf16**, **utf16be**, or **utf8** (only with version 2.4) 
-    * If ID3v1 tags should be removed: **yes** or **no**
+* **metadata**: Metadata refers to the id3 headers of (mostly) mp3 files that contain information about such things as title, artist, album, genre etc. Poca allows for modifying the id3 header of the downloaded file by setting override values on a subscription basis. Within the 'settings' context metadata allows you to choose what format poca should use when writing id3 headers. See here for more on ID3 versions and encodings. Under the metadata element you have the following options: 
+    * What version of ID3 (**id3version**) should be used. Values: **2.3** or **2.4**
+    * What encoding (**id3encoding**) should be used. Values: **latin1**, **utf16**, **utf16be**, or **utf8** (only with version 2.4) 
+    * If ID3v1 tags should be removed. Values: **yes** or **no**
 
 * **mail_account**: _Currently not in use_. Intended to setup a mail configuration so that poca can inform of any errors encountered by email. Useful if the program is running as a cron job and so problems would only be noticed when podcasts failed to update.
 
