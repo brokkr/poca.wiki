@@ -30,6 +30,21 @@ In short, the advantage of using version 2.4 is that it allows for using utf8 en
 
 * **mail_account**: _Currently not in use_. Intended to setup a mail configuration so that poca can inform of any errors encountered by email. Useful if the program is running as a cron job and so problems would only be noticed when podcasts failed to update.
 
+## Subscriptions
+Each **subscription** is created as an element under the **subscriptions** element. The structure of a subscription element is as follows:
+```
+<subscription>
+    <title>francais facile</title>
+    <url>http://www.rfi.fr/radiofr/podcast/journalFrancaisFacile.xml</url>
+    <max_mb>20</max_mb>
+    <metadata>
+        <artist>Radio France Internationale</artist>
+        <album>Journal en français facile</album>
+        <genre>podcast</genre>
+    </metadata>
+</subscription>
+```
+
 
 
 
