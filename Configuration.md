@@ -25,7 +25,7 @@ Settings allows you to configure three aspects of how poca works:
     * What version of ID3 (**id3version**) should be used: **2.3** or **2.4**
     * What encoding (**id3encoding**) should be used: **latin1**, **utf16**, **utf16be**, or **utf8** (only with version 2.4) 
     * If ID3v1 tags should be removed: **yes** or **no**
-<br />In short, the advantage of using version 2.4 is that it allows for using utf8 encoding. The disadvantage is that a lot of hardware (e.g. the Sandisk Sansa Clip models) and software (including all Windows operating systems) still does not recognise version 2.4, only 2.3. If all this means nothing to you and your podcasts are in English or another Western European language, you can safely leave the settings to their defaults. If not you might try changing **id3version** to 2.4 and encoding to **utf8** and test it with your mp3 player.
+<br /><br />In short, the advantage of using version 2.4 is that it allows for using utf8 encoding. The disadvantage is that a lot of hardware (e.g. the Sandisk Sansa Clip models) and software (including all Windows operating systems) still does not recognise version 2.4, only 2.3. If all this means nothing to you and your podcasts are in English or another Western European language, you can safely leave the settings to their defaults. If not you might try changing **id3version** to 2.4 and encoding to **utf8** and test it with your mp3 player.
 
 * **mail_account**: _Currently not in use_. Intended to setup a mail configuration so that poca can inform of any errors encountered by email. Useful if the program is running as a cron job and so problems would only be noticed when podcasts failed to update.
 
