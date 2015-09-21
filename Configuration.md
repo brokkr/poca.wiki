@@ -11,12 +11,12 @@ The configuration file is created to be as self-explanatory as possible. It is d
 ## Settings
 Settings allows you to configure three aspects of how poca works:
 * base_directory: The directory that will contain the audio files. Under this directory poca will create a subdirectory for each subscription:
-`    base_directory`
-`        |--- subscription directory`
-`        |        |--- something.mp3`
-`        |        |--- somethingother.mp3`
-`        |        |--- ...`
-`        |--- subscription directory`
-`        |         |--- ...`
-`    etc.`
+```    base_directory
+        |--- subscription directory
+        |        |--- something.mp3
+        |        |--- somethingother.mp3
+        |        |--- ...
+        |--- subscription directory
+        |         |--- ...
+    etc.```
 
