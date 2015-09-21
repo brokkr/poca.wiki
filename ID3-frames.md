@@ -8,13 +8,12 @@ The list is taken from http://puddletag.sourceforge.net/source/id3.html and orig
 |album         |TALB     |
 |albumartist   |TPE2     |
 |albumsortorder|TSOA     |
+|arranger      |TPE4     |
+|artist        |TPE1     |
+|audiodelay 	|TDLY|
+|audiolength 	|TLEN|
+|audiosize 	|TSIZ|
 
-
-arranger 	TPE4
-artist 	TPE1
-audiodelay 	TDLY
-audiolength 	TLEN
-audiosize 	TSIZ
 author 	TOLY
 bpm 	TBPM
 composer 	TCOM
