@@ -25,8 +25,7 @@ Settings allows you to configure three aspects of how poca works:
     * What version of ID3 (**id3version**) should be used: **2.3** or **2.4**
     * What encoding (**id3encoding**) should be used: **latin1**, **utf16**, **utf16be**, or **utf8** (only with version 2.4) 
     * If ID3v1 tags should be removed: **yes** or **no**
-
-In short, the advantage of using version 2.4 is that it allows for using utf8 encoding. The disadvantage is that a lot of hardware (e.g. the Sandisk Sansa Clip models) and software (including all Windows operating systems) still does not recognise version 2.4, only 2.3. If all this means nothing to you and your podcasts are in English or another Western European language, you can safely leave the settings to their defaults. If not you might try changing **id3version** to 2.4 and encoding to **utf8** and test it with your mp3 player.
+<br />In short, the advantage of using version 2.4 is that it allows for using utf8 encoding. The disadvantage is that a lot of hardware (e.g. the Sandisk Sansa Clip models) and software (including all Windows operating systems) still does not recognise version 2.4, only 2.3. If all this means nothing to you and your podcasts are in English or another Western European language, you can safely leave the settings to their defaults. If not you might try changing **id3version** to 2.4 and encoding to **utf8** and test it with your mp3 player.
 
 * **mail_account**: _Currently not in use_. Intended to setup a mail configuration so that poca can inform of any errors encountered by email. Useful if the program is running as a cron job and so problems would only be noticed when podcasts failed to update.
 
@@ -57,8 +56,11 @@ And here is an example of a subscription to a news in French podcast:
     </metadata>
 </subscription>
 ```
-* **title**: Title of show/subscription. Used only to name the subscription subdirectory under the **base_directory**, not to insert into ID3 headers. _Required_
+* **title**: Title of show/subscription. Used only to name the subscription subdirectory under the **base_directory**, not to insert into ID3 headers. _Required_ 
+
 * **url**: The address of the RSS feed of the podcast. _Required_
-* **max_mb**: The maximum number of megabytes (integer) to be allotted to the subscription. Only the most recent episodes will be downloaded and of those only those that can be fitted within the allotted space. E.g. if each episode takes up 7 Mb, a **max_mb** setting of 20 will cause the latest two episodes to be downloaded. _Required_
+
+* **max_mb**: The maximum number of megabytes (integer) to be allotted to the subscription. Only the most recent episodes will be downloaded and of those only those that can be fitted within the allotted space. E.g. if each episode takes up 7 Mb, a **max_mb** setting of 20 will cause the latest two episodes to be downloaded. _Required_ 
+
 * **metadata**: Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). Example: The 'Savage Love' podcast has 'The Stranger' as the value of the 'artist' field in the id3 header. 'The Stranger' is the publisher of the podcast but I prefer to have the name of the host - Dan Savage - as the 'artist'. This can be done by creating an 'artist' element for the subscription and giving it the value 'Dan Savage'. Or if your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion. A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page. <br /><br />
 If you do not wish to overwrite any metadata simply leave out the **metadata** element of your subscription and poca will not touch the id3 headers in the files of that subscription. This applies as well if the files do not use id3 headers (e.g. Ogg files)
