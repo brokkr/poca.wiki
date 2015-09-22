@@ -5,7 +5,7 @@
 4. Running
 
 ## Development
-1. Architecture
+1. [Architecture](https://github.com/brokkr/poca/wiki/Architecture)
 2. Files
 3. [Testing](https://github.com/brokkr/poca/wiki/Testing)
 4. [Ideas](https://github.com/brokkr/poca/wiki/Ideas)
