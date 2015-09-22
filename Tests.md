@@ -1,0 +1,9 @@
+## Mutagen
+* On mp3s without original headers, do the created id3 headers respect version and encoding settings? And can we override the initial title?
+* Do all encodings/version combos work? What happens when incompatible ones are used?
+* What happens when we try to save non-2.3 frames to 2.3?
+* What happens when we try to add frames not in the dictionary?
+* How about unicode? 
+    * Is the configuration file prepared for accepting unicode overrides?
+    * Do any podcasts v2.3/v2.4 use unicode? Can I get hold of something in hebrew or chinese or arabic to test what they use and what happens when we add/alter frames?
+
