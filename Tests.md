@@ -1,3 +1,6 @@
+# Testing
+Before hitting 0.2 I want to make sure that mutagen is working correctly. We need to be able to handle most use cases and catch/ignore any outlier errors. 
+
 ## Mutagen
 * On mp3s without original headers, do the created id3 headers respect version and encoding settings? And can we override the initial title?
 * Do all encodings/version combos work? What happens when incompatible ones are used?
