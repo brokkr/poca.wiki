@@ -6,4 +6,6 @@
 * How about unicode? 
     * Is the configuration file prepared for accepting unicode overrides?
     * Do any podcasts v2.3/v2.4 use unicode? Can I get hold of something in hebrew or chinese or arabic to test what they use and what happens when we add/alter frames?
+    * Alternatively: Import poco, manually set the overrides and settings and use the function on a random mp3.
+
 
