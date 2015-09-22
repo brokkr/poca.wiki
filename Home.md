@@ -1,7 +1,11 @@
-# Poca
+## Usage
+1. Features
+2. Installation
+3. [Configuration](https://github.com/brokkr/poca/wiki/Configuration)
+4. Running
 
-1. Installation
-2. [Configuration](https://github.com/brokkr/poca/wiki/Configuration)
-3. Running
-4. Architecture
-5. Files
+## Development
+1. Architecture
+2. Files
+3. Testing
+4. Ideas
