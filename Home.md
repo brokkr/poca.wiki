@@ -7,5 +7,5 @@
 ## Development
 1. Architecture
 2. Files
-3. Testing
-4. Ideas
+3. [Testing](https://github.com/brokkr/poca/wiki/Testing)
+4. [Ideas](https://github.com/brokkr/poca/wiki/Ideas)
