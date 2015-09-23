@@ -67,3 +67,5 @@ Three options:
 * Do what Mp3Tag does and present 3 choices: 2.3/latin1, 2.3/utf16 and 2.4/utf8
 
 I like the second one best. It's in keeping with removeid3v1 (yes/no) and the odd one out - 2.4/latin1 - is a valid combination (VLC accepts it) even if Windows does not. 
+
+As regards writing non-latin1 characters using latin1 encoding... Use a 'Try' and catch the error. Report problem back to user. See if any changes to original header are saved.
