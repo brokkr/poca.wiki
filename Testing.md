@@ -5,7 +5,7 @@ Before hitting 0.2 I want to make sure that mutagen is working correctly. For an
 * commuicate problems to the user
 
 ## Mutagen
-* Test that non-mp3 files don't throw errors, regardless of metadata settings (linux voice has an ogg-podcast)
+* ~~Test that non-mp3 files don't throw errors, regardless of metadata settings (linux voice has an ogg-podcast)~~ Ogg files download and are not harmed regardless of metadata settings
 * Test that creation of id3 headers work properly
 * On mp3s without original headers, do the created id3 headers respect version and encoding settings? And can we override the initial title?
 * Do all encodings/version combos work? What happens when incompatible ones are used?
