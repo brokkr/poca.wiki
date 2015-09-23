@@ -44,4 +44,10 @@ UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-1: ord
 ```
 Changing encoding to 'utf8' results in no errors and correct tagging.
 
+### Combinations
+* 2.4/latin1: Works with Mp3Tag AND Windows OS
+* 2.4/utf8: Works with Mp3Tag. Windows correctly represents all Western characters but not non-western ones (chinese)
+* 2.4/utf16: Works with Mp3Tag. Tag appears empty/non-existant in Windows OS.
+* 2.4/utf16be: As above.
+
 
