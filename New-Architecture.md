@@ -24,6 +24,16 @@ The **action** and **group** are linked thus:
 |discard|None|Move entry from GREEN to NRED|
 |delete|Delete file from folder|Move entry from OYELLOW to NRED|
 |detain|None|Move entry from OYELLOW to NYELLOW|
+|disdain|None|Move entry from ORED to NRED|
 |disown|None|Move entry from ORED to BLACK|
 
 disown is new. We go through the OREDs and if the entry is no longer in the feed we disown it, meaning we exclude it from going into NRED. 
+
+The current unified operation on all entries (the 'lemons' group) we will serialize operations, performing actions on GREEN first, then OYELLOW and finally ORED. This means for example that we will try to sate the channel's appetite with green first. If there is still room, then we take from the OYELLOW group etc. There should be nothing about later groups that would change what we decide to do with prior groups.
+
+This means that for each groups some actions are possible:
+
+|Group|Possible actions|
+|GREEN|**download**, **discard**|
+|OYELLOW|**delete**, **detain**|
+|ORED|**disdain**, **download**, **disown**|
