@@ -65,14 +65,18 @@ To move efficiently through the GROUPs we will need to ascertain if we can skip 
 
 ***
 QUESTION: Do we start file operations concurrently with analysis (one group or one entry at a time) or do we add both file operations sets into a list, then deal with them after analysis is done?
+
 PRO Concurrent Operations:
+
 * If a file fails, we can substitute another
 * Less chance of DB getting out of step with realities
 * No more groups
+
 PRO Final Step Operations:
+
 * Allows for more sensible presentation to the user (here's what we're going to do)
 * Cleaner separation in code
 * Seems more 'correct': Think first, act later
+
 ***
 
-* 
