@@ -34,6 +34,7 @@ The current unified operation on all entries (the 'lemons' group) we will serial
 This means that for each groups some actions are possible:
 
 |Group|Possible actions|
+|-----|----------------|
 |GREEN|**download**, **discard**|
 |OYELLOW|**delete**, **detain**|
 |ORED|**disdain**, **download**, **disown**|
