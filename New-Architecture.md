@@ -1,6 +1,6 @@
 Instead of amalgating all the various element types into one big pile and the figure out what to do with the constituent pieces, we treat GREEN, YELLOW and RED separately, in that order. This means some duplication of effort but much simpler objects.
 
-Instead of all the cirusfruits we operation with three before and three after **groups**:
+Instead of all the cirusfruits we operate with three before and three after **groups**:
 
 |Before|Explanation|After|
 |------|-----------|-----|
