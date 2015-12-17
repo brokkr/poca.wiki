@@ -14,7 +14,7 @@ During operation the backlog is read into memory and the following categories ar
 |-------|----------------|
 |oranges|All known|
 |lemons|All potential|
-|limes|To be used|
+|limes|To be used going forward (includes old and to-be-downloaded files) |
 |pomelos|To be downloaded|
 |grapefruits|To be deleted|
 |citrons|To be discarded|
