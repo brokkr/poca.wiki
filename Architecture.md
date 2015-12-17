@@ -10,13 +10,13 @@ The backlog keeps track of two categories of episodes. Those currently in use, a
 
 During operation the backlog is read into memory and the following categories are created:
 
-|. |Object|Category|
-|----|-------|----------------|
-|.|oranges|All known|
-|.|lemons|All potential|
-|.|limes|To be used going forward (includes old and to-be-downloaded files) |
-|.|pomelos|To be downloaded|
-|.|grapefruits|To be deleted|
-|.|citrons|To be discarded|
+|Object|Category|
+|-------|----------------|
+|oranges|All known|
+|lemons|All potential|
+|limes|To be used going forward (includes old and to-be-downloaded files) |
+|pomelos|To be downloaded|
+|grapefruits|To be deleted|
+|citrons|To be discarded|
 
 {Make clear what the sets' relationships to one another is}
