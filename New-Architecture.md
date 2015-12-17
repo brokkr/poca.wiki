@@ -78,5 +78,8 @@ PRO Final Step Operations:
 * Cleaner separation in code
 * Seems more 'correct': Think first, act later
 
+Alternatively: Check for file but don't download
+See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head
+
 ***
 
