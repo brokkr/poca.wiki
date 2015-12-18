@@ -14,6 +14,9 @@ For each channel the BEFORE groups are initialized and populated with stuff from
 
 The reasons for removing old entries when they are no longer in the feed is that we may reuse ORED entries if max_bytes has increased. If entries that are no longer in the feed are requested we may end up asking for files that don't exist anymore. Also it keeps the log from growing too fat. The reason for doing it at the start is that it seems logical to separate refreshing entries from the feed from taking action on entries in the feed. Also it means that we might be able to skip out early.
 
+* GREEN is anything in feed not in OYELLOW or ORED. GREEN is a new list.
+* BLACK is anything in ORED not in feed. BLACK is a new list attached to channel instance (for testing purposes) but mainly it is subtracted from ORED.
+
 ### Actions
 
 Actions are methods used on a single entry in a subscription, i.e. all we know about a single audio file.
