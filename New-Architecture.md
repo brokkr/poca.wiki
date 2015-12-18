@@ -16,12 +16,14 @@ The reasons for removing old entries when they are no longer in the feed is that
 
 ### Actions
 
-Then we go through them one after another, first GREEN, then OYELLOW, and finally ORED, deciding what action to take on a single entry, corresponding to a single audio file. This means
+Actions are methods used on a single entry in a subscription, i.e. all we know about a single audio file.
+
+Each action encompasses:
 
 1. What file operations to take on an entry (download, delete, none)
 2. What group the entry belongs in after file operations: NYELLOW or NRED
 
-The **action** and **group** are linked thus:
+Each actions is only relevant to specific groups. 
 
 |Action|File operation|Grouping|
 |------|-----|--------------|
