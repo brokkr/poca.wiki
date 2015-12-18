@@ -16,7 +16,7 @@ The reasons for removing old entries when they are no longer in the feed is that
 
 ### Actions
 
-Then we go through them one after another, first GREEN, then OYELLOW, and finally ORED, deciding what action to take. This means
+Then we go through them one after another, first GREEN, then OYELLOW, and finally ORED, deciding what action to take on a single entry, corresponding to a single audio file. This means
 
 1. What file operations to take on an entry (download, delete, none)
 2. What group the entry belongs in after file operations: NYELLOW or NRED
@@ -90,7 +90,7 @@ Alternatively, we create two sub-classes, one OLD, one NEW, and simply use the c
 
 This will facilitate storing the `new` object and ressurecting it as `old` in a single line.
 
-The actions should be internal methods of the Channel class, where the file actions may be farmed out to a separate module to keep things clean. The remaining code should either all be in init or be divided into 'super'methods:
+The single entry actions should be internal methods of the Channel class, where the file actions may be farmed out to a separate module to keep things clean. The remaining code should either all be in init or be divided into step methods. These can then be aggregated into supermethods:
 
 * **init**: Create a 'hollow' instance, update with logs
 * **update**: Update with feeds
