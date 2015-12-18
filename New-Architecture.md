@@ -32,8 +32,8 @@ Instead of the current unified operation on all entries (the 'lemons' group) we 
 |Group|Need to know|Possible actions|
 |-----|------------|----------------|
 |GREEN|Size restrictions|**download** or **discard**|
-|OYELLOW|Size restrictions|**delete** or **detain**|
-|ORED|Reconfigure flag, Size restrictions|**disdain** or **download**|
+|OYELLOW|Size restrictions, status|**delete** or **detain**|
+|ORED|Size restrictions, status|**disdain** or **download**|
 
 We no longer check for flags or changes before we process ORED. We simply proceed to it if necessary. 'reconfigure' / 'restart' is still needed to delete logs and files but nothing else.
 
