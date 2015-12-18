@@ -11,4 +11,4 @@
 4. [Ideas](https://github.com/brokkr/poca/wiki/Ideas)
 
 ## Branching
-1. 1. [Reworking](https://github.com/brokkr/poca/wiki/New-Architecture)
+1. [Reworking](https://github.com/brokkr/poca/wiki/New-Architecture)
