@@ -61,7 +61,7 @@ To move efficiently through the GROUPs we will need to ascertain if we can skip 
 * If we are full after OYELLOW, all elements in ORED are to be _disdained_
 * If we are not full after OYELLOW (and we either want to reconfigure or just keep things simple), we move on to ORED
 
-This leaves open the question if we start file operations concurrently with analysis (one group or one entry at a time) or if we add both file operations sets into a list, then deal with them after analysis is done.
+This leaves open the question if we start file operations concurrently with analysis (one group or one entry at a time) or if we figure out what we want first, adding entries to an actions list and then deal with them after analysis is done.
 
 ##### Concurrent Operations
 
@@ -76,8 +76,12 @@ This leaves open the question if we start file operations concurrently with anal
 * Seems more 'correct': Think first, act later
 
 Variations on final step:
- * Check for file but don't download (See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head)
+
+* Check for file but don't download (See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head)
 * WHILE operation: If any of the chosen fail, we go through the discarded until EITHER there are no more discarded OR we are sated.
+
+##### Verdict
+'One group at a time'-operations. Test both variations to see which is neater and/or safer. 
 
 ### Python objects
 Each subscription is an instance of the Channel class. The class will have all the groupings (GREEN, OYELLOW, ORED, NYELLOW, NRED) attached. Whatever data is logged will not be ressurected wholesale but channeled into the apropriate objects and channeled back into an appropriate form for storage. 
