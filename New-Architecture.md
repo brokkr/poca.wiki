@@ -15,7 +15,7 @@ The reasons for removing old entries when they are no longer in the feed is that
 Then we go through them one after another, first GREEN, then OYELLOW, and finally ORED, deciding what action to take. This means
 
 1. What file operations to take on an entry (download, delete, none)
-2. What group the entry belongs in after file operations: NYELLOW, NRED or BLACK
+2. What group the entry belongs in after file operations: NYELLOW or NRED
 
 The **action** and **group** are linked thus:
 
@@ -27,7 +27,16 @@ The **action** and **group** are linked thus:
 |detain|None|Move entry from OYELLOW to NYELLOW|
 |disdain|None|Move entry from ORED to NRED|
 
-Instead of the current unified operation on all entries (the 'lemons' group) we will serialize operations, performing actions on GREEN first, then OYELLOW and finally ORED. This means for example that we will try to sate the channel's appetite with green first. If there is still room, then we take from the OYELLOW group etc. There should be nothing about later groups that would change what we decide to do with prior groups. The advantage to this approach is that it makes the decision making process for each entry simpler, all decisions being either or. In GREEN, we either download or discard, in OYELLOW we either detain or delete, and in ORED we either download or disdain.
+Instead of the current unified operation on all entries (the 'lemons' group) we will serialize operations, performing actions on GREEN first, then OYELLOW and finally ORED. This means for example that we will try to sate the channel's appetite with green first. If there is still room, then we take from the OYELLOW group etc. There should be nothing about later groups that would change what we decide to do with prior groups. 
+
+The advantages to this approach is 
+* that it makes the decision making process for each entry simpler, all decisions being either or. 
+* It cuts down on the number of groupings and so makes the code less impenetrable
+* It's easier to understand
+
+The disadvantages are
+* It makes for two layers of 'are we done yet' decision makings: One at the entry level and one at the group level
+* It might make keeping the entries in the correct order trickier. I'll certainly need to check to ensure that we are getting the latest podcasts as well as the correct number.
 
 |Group|Need to know|Possible actions|
 |-----|------------|----------------|
