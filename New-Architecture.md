@@ -2,7 +2,7 @@ Instead of amalgating all the various element types into one big pile and the fi
 
 ### Groups
 
-Instead of all the cirusfruits we operate with three before groups and two after **groups**:
+Instead of all the 'citrus fruits' we operate with three before groups and two after **groups**:
 
 |Before|Explanation|After|
 |------|-----------|-----|
