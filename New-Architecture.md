@@ -77,7 +77,9 @@ Alternatively: Check for file but don't download
 See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head
 
 ### Python objects
-Each subscription is an instance of the Channel class. The class will have all the groupings (GREEN, OYELLOW, ORED, NYELLOW, NRED) attached as well as the actions as methods. Whatever data is logged will not be ressurected wholesale but channeled into the apropriate objects and channeled back into an appropriate form for storage. Alternatively, we create two sub-classes, one OLD, one NEW, and simply use the color terms for the objects therein. GREEN is just attached to the main instance. E.g.
+Each subscription is an instance of the Channel class. The class will have all the groupings (GREEN, OYELLOW, ORED, NYELLOW, NRED) attached. Whatever data is logged will not be ressurected wholesale but channeled into the apropriate objects and channeled back into an appropriate form for storage. 
+
+Alternatively, we create two sub-classes, one OLD, one NEW, and simply use the color terms for the objects therein. GREEN is just attached to the main instance. E.g.
 
     mchannel = poco.Channel(entry_from_subscription_list)
     mchannel.old = poco.Old(entry_from_subscription_list)
@@ -86,7 +88,10 @@ Each subscription is an instance of the Channel class. The class will have all t
 
     mchannel.new = poco.New()
 
-The remaining code should either all be in init or be divided into 'super'methods:
+This will facilitate storing the `new` object and ressurecting it as `old` in a single line.
+
+The actions should be internal methods of the Channel class, where the file actions may be farmed out to a separate module to keep things clean. The remaining code should either all be in init or be divided into 'super'methods:
+
 * **init**: Create a 'hollow' instance, update with logs
 * **update**: Update with feeds
 * **upgrade**: Run the groups as detailed above. We may need to create either a general group method or specific green/yellow/red upgrade methods. Probably start with the latter option for testing and then simplify into the former.
