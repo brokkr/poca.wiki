@@ -76,3 +76,8 @@ PRO Final Step Operations:
 Alternatively: Check for file but don't download
 See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head
 
+### Python objects
+Each subscription is an instance of the Channel class. The class will have all the groupings (GREEN, OYELLOW, ORED, NYELLOW, NRED) attached as well as the actions as methods. The remaining code should either all be in init or be divided into 'super'methods:
+* **init**: Create a 'hollow' instance, update with logs
+* **update**: Update with feeds
+* **upgrade**: Run the groups as detailed above. We may need to create either a general group method or specific green/yellow/red upgrade methods. Probably start with the latter option for testing and then simplify into the former.
