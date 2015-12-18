@@ -1,5 +1,7 @@
 Instead of amalgating all the various element types into one big pile and the figure out what to do with the constituent pieces, we treat GREEN, YELLOW and RED separately, in that order. This means some duplication of effort but much simpler objects.
 
+### Groups
+
 Instead of all the cirusfruits we operate with three before groups and two after **groups**:
 
 |Before|Explanation|After|
@@ -11,6 +13,8 @@ Instead of all the cirusfruits we operate with three before groups and two after
 For each channel the BEFORE groups are initialized and populated with stuff from the log and the feeds. This means adding new entries to GREEN and removing missing entries from ORED. For each channel the AFTER groups are rebuilt anew before being written back to the log.
 
 The reasons for removing old entries when they are no longer in the feed is that we may reuse ORED entries if max_bytes has increased. If entries that are no longer in the feed are requested we may end up asking for files that don't exist anymore. Also it keeps the log from growing too fat. The reason for doing it at the start is that it seems logical to separate refreshing entries from the feed from taking action on entries in the feed. Also it means that we might be able to skip out early.
+
+### Actions
 
 Then we go through them one after another, first GREEN, then OYELLOW, and finally ORED, deciding what action to take. This means
 
@@ -46,6 +50,8 @@ The disadvantages are
 
 We no longer check for flags or changes before we process ORED. We simply proceed to it if necessary. 'reconfigure' / 'restart' is still needed to delete logs and files but nothing else.
 
+### Process
+
 To move efficiently through the GROUPs we will need to ascertain if we can skip out early.
 
 * If we are full after GREEN, all elements in OYELLOW are to be _deleted_, all elements in ORED are to be _disdained_
@@ -53,8 +59,7 @@ To move efficiently through the GROUPs we will need to ascertain if we can skip 
 * If we are full after OYELLOW, all elements in ORED are to be _disdained_
 * If we are not full after OYELLOW (and we either want to reconfigure or just keep things simple), we move on to ORED
 
-***
-QUESTION: Do we start file operations concurrently with analysis (one group or one entry at a time) or do we add both file operations sets into a list, then deal with them after analysis is done?
+This leaves open the question if we start file operations concurrently with analysis (one group or one entry at a time) or if we add both file operations sets into a list, then deal with them after analysis is done.
 
 PRO Concurrent Operations:
 
@@ -70,6 +75,4 @@ PRO Final Step Operations:
 
 Alternatively: Check for file but don't download
 See: http://stackoverflow.com/questions/20387246/checking-file-exists-before-download-using-head
-
-***
 
