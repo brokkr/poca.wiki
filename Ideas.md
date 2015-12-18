@@ -16,5 +16,5 @@
 * List comprehension might simplify and shorten the code a bit? Especially the 'channel' functions...
 * More class based
 * sqlite logging?
-* feedparser dependency ditched? check if feedparser has been ported to Python3 / is still a living breathing project
+* ~~ditch feedparser dependency?~~ Feedparser seems to be [alive and well](https://github.com/kurtmckee/feedparser/graphs/contributors) and ported/porting to Python 3. 
 * Port to Python 3
