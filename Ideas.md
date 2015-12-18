@@ -16,5 +16,5 @@
 * List comprehension might simplify and shorten the code a bit? Especially the 'channel' functions...
 * More class based
 * sqlite logging?
-* ~~ditch feedparser dependency?~~ Feedparser seems to be [alive and well](https://github.com/kurtmckee/feedparser/graphs/contributors) and ported/porting to Python 3. 
+* ~~ditch feedparser dependency?~~ Feedparser seems to be [alive and well](https://github.com/kurtmckee/feedparser/graphs/contributors) and ported/porting to Python 3. Fixing the external dependencies to Mutagen and Feedparser seems to be the way to go here.
 * Port to Python 3
