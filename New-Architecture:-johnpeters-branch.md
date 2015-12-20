@@ -1,3 +1,13 @@
+> “StrexCorp Synernists Inc., majority shareholder of J.P.’s OJ, Ltd., is recalling all oranges and juices due to…”
+
+> And here there’s just a dark red smudge across the words.
+
+> “StrexCorp apologizes for any inconveniences, disappearances, lethargy, and/or multiplicity you may have experienced.”
+
+> _-- Welcome to Night Vale: Episode 38 - Orange Grove_
+
+
+
 Instead of amalgating all the various element types into one big pile and the figure out what to do with the constituent pieces, we treat GREEN, YELLOW and RED separately, in that order. This means some duplication of effort but much simpler objects.
 
 ### Groups
