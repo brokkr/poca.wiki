@@ -1,0 +1,1 @@
+To avoid having to run through two sets of entries we want to see if we can extend the feed with local information.
