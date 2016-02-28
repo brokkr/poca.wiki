@@ -7,12 +7,13 @@
 > _-- Welcome to Night Vale: Episode 38 - Orange Grove_
 
 
+### Processing
 
-Instead of amalgating all the various element types into one big pile and the figure out what to do with the constituent pieces, we treat GREEN, YELLOW and RED separately, in that order. This means some duplication of effort but much simpler objects.
+The processing of each subscription channel needs to deal with two different information sources, the feed and locally stored information (from an earlier feed grab). Then the processing needs to answer two questions for each entry:
+1. Do we want the file?
+2. Do we already have the file?
 
-### Groups
-
-Instead of all the 'citrus fruits' we operate with three before groups and two after **groups**:
+While it is possible to run through the feed and locally stored information separately, this will lead to a doubling of effort. Instead we amalgate the information into one combo feed and in so doing, we collapse the decision tree. 
 
 |Before|Explanation|After|
 |------|-----------|-----|
