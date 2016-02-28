@@ -10,6 +10,7 @@
 ### Processing
 
 The processing of each subscription channel needs to deal with two different information sources, the feed and locally stored information (from an earlier feed grab). Then the processing needs to answer two questions for each entry:
+
 1. Do we want the file?
 2. Do we already have the file?
 
