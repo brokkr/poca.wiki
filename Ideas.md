@@ -1,7 +1,11 @@
 ## Features
-* Renaming files from metadata
-* max_mb supplemented by max_episodes
-
+* 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
+* 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. Improved output.
+* 0.5: Renaming files from tags and/or podcast metadata.
+* 0.6: Self-righting: Insuring that the db and the files on disk never get out of sync whatever happens.
+* 0.7: Maximum can be specified as space and/or number of episodes or left out entirely.
+* 0.8: Support for .ogg and other formats
+* 0.9: Subscription editing via the command line. Default suggestions (i.e. title) are presented to user. Possible search engine addition.
 
 ## Issues
 
