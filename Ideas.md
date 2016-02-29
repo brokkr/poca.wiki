@@ -16,5 +16,5 @@
 
 ## Code
 * Extensive logger.debug use along with command line option to get debug info
-* Fewer assumptions, more testing, e.g. [about feeds](about feeds). 
+* Fewer assumptions, more try except.
 * Port to Python 3
