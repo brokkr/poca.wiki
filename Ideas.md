@@ -15,8 +15,6 @@
 * Default download directory (use os to get user home and replace default)
 
 ## Code
-* exntesive logger.debug use along with command line option to get debug info
+* Extensive logger.debug use along with command line option to get debug info
 * Fewer assumptions, more testing, e.g. [about feeds](about feeds). 
 * Port to Python 3
-
-
