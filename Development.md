@@ -1,6 +1,6 @@
 ## Before 0.3
 * ~~Ensure that all output goes through output.Out class (no print)~~
-* Consistent Exit() behaviour and error reporting
+* ~~Consistent Exit() behaviour and error reporting~~
 * ~~Default configuration file is written from python string rather than copied from (presumed) location in file system.~~
 
 ## Timeline
