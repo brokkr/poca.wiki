@@ -3,6 +3,7 @@
 * Implement Error specific handling/formatting
 * Consistent Exit() behaviour and error reporting
 * Reimplement file logger
+* Default configuration file is written from python string rather than copied from (presumed) location in file system.
 
 ## Features
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
