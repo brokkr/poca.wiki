@@ -1,14 +1,13 @@
 ## Before 0.3
-* Ensure that all output goes through output.Out class (no print)
-* Implement Error specific handling/formatting
+* ~~Ensure that all output goes through output.Out class (no print)~~
 * Consistent Exit() behaviour and error reporting
-* Reimplement file logger
 * Default configuration file is written from python string rather than copied from (presumed) location in file system.
 
 ## Timeline
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
 * 0.3.1: Nicer output, possibly colors
 * 0.3.2: Debug output option, awareness of info-error-critical levels
+* 0.3.3: Reimplement file logger
 * 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. 
 * 0.5: Renaming files from tags and/or podcast metadata.
 * 0.6: Self-righting: Insuring that the db and the files on disk never get out of sync whatever happens.
