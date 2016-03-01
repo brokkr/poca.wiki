@@ -9,7 +9,7 @@
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
 * 0.3.1: Nicer output, possibly colors
 * 0.3.2: Debug output option, awareness of info-error-critical levels
-* 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. Improved output.
+* 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. 
 * 0.5: Renaming files from tags and/or podcast metadata.
 * 0.6: Self-righting: Insuring that the db and the files on disk never get out of sync whatever happens.
 * 0.7: Maximum can be specified as space and/or number of episodes or left out entirely.
