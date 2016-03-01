@@ -30,3 +30,4 @@
 ### Specifics
 * Test that all required options for each subscription is set - simiar to settings check
 * Check to see if feed has  changed since last time before processing
+* Due to using sets, to-be-removed entries are listed in random order. It doesn't matter in which order they are deleted but it looks kinda sloppy listing them randomly.
