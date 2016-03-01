@@ -1,3 +1,9 @@
+## Before 0.3
+* Ensure that all output goes through output.Out class (no print)
+* Implement Error specific handling/formatting
+* Consistent Exit() behaviour and error reporting
+* Reimplement file logger
+
 ## Features
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
 * 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. Improved output.
@@ -19,8 +25,3 @@
 * Fewer assumptions, more try except.
 * Port to Python 3
 
-### Before 0.3
-* Ensure that all output goes through output.Out class (no print)
-* Implement Error specific handling/formatting
-* Consistent Exit() behaviour and error reporting
-* Reimplement file logger
