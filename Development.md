@@ -5,8 +5,10 @@
 * Reimplement file logger
 * Default configuration file is written from python string rather than copied from (presumed) location in file system.
 
-## Features
+## Timeline
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
+* 0.3.1: Nicer output, possibly colors
+* 0.3.2: Debug output option
 * 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. Improved output.
 * 0.5: Renaming files from tags and/or podcast metadata.
 * 0.6: Self-righting: Insuring that the db and the files on disk never get out of sync whatever happens.
