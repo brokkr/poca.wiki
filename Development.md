@@ -30,3 +30,4 @@
 
 ### Specifics
 * Test that all required options for each subscription is set - simiar to settings check
+* Check to see if feed has  changed since last time before processing
