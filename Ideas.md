@@ -14,7 +14,13 @@
 * Fewer required options, more defaults
 * Default download directory (use os to get user home and replace default)
 
-## Code
+### Code
 * Extensive logger.debug use along with command line option to get debug info
 * Fewer assumptions, more try except.
 * Port to Python 3
+
+### Before 0.3
+* Ensure that all output goes through output.Out class (no print)
+* Implement Error specific handling/formatting
+* Consistent Exit() behaviour and error reporting
+* Reimplement file logger
