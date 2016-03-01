@@ -26,3 +26,5 @@
 * Fewer assumptions, more try except.
 * Port to Python 3
 
+### Specifics
+* Test that all required options for each subscription is set - simiar to settings check
