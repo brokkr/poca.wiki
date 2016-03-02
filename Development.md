@@ -1,10 +1,10 @@
 ## Before 0.3
 * ~~Ensure that all output goes through output.Out class (no print)~~
 * ~~Default configuration file is written from python string rather than copied from (presumed) location in file system.~~
-* Outcome is used on all file operations occuring outside of config and channel
-* Exit is used in conjunction with Outcome. If Outcome.success is False, we quit. Exit is only used from 'main program', not from 'services' functions, like those in files.
-* Output is used consistently to report Outcome.msg. Outcome.msg is concise and includes relevant info, like the name of the directory or file, and when appropriate, includes the Error.message.
-* Minimize 'custom' output. Stick to the concise msg's of Outcome.
+* ~~Outcome is used on all file operations occuring outside of config and channel~~
+* ~~Exit is used in conjunction with Outcome. If Outcome.success is False, we quit. Exit is only used from 'main program', not from 'services' functions, like those in files.~~
+* ~~Output is used consistently to report Outcome.msg. Outcome.msg is concise and includes relevant info, like the name of the directory or file, and when appropriate, includes the Error.message.~~
+* ~~Minimize 'custom' output. Stick to the concise msg's of Outcome.~~
 
 ## Timeline
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
