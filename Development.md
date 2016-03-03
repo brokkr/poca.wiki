@@ -5,13 +5,13 @@
 * ~~Exit is used in conjunction with Outcome. If Outcome.success is False, we quit. Exit is only used from 'main program', not from 'services' functions, like those in files.~~
 * ~~Output is used consistently to report Outcome.msg. Outcome.msg is concise and includes relevant info, like the name of the directory or file, and when appropriate, includes the Error.message.~~
 * ~~Minimize 'custom' output. Stick to the concise msg's of Outcome.~~
+* Reimplement file logger
 * Testing...
 
 ## Timeline
 * 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
 * 0.3.1: Nicer output, possibly colors
 * 0.3.2: Debug output option, awareness of info-error-critical levels
-* 0.3.3: Reimplement file logger
 * 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. 
 * 0.5: Renaming files from tags and/or podcast metadata.
 * 0.6: Self-righting: Insuring that the db and the files on disk never get out of sync whatever happens.
