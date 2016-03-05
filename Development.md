@@ -37,6 +37,10 @@
 * Fewer assumptions, more try except.
 * Port to Python 3
 
+### site specifics
+* BBC Newshour entry lengths are wrongly listed, making them 'stop' at 69% download
+* The Bugle's old [The Times feed](http://podcast.timesonline.co.uk/rss/thebuglemp3.rss) - and maybe iTunes-oriented feeds in general - do not have entry.ids (amongst other things?) Should we target this (these?) and devise alternate ways?
+
 ### Specifics
 * Test that all required options for each subscription is set - simiar to settings check
 * Check to see if feed has  changed since last time before processing
