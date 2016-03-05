@@ -10,6 +10,13 @@
 * E.g. Feed is parsed successfully. We pass the outcome to output. Unless we're debugging only NullHandler gets word. If feed is parsed unsuccessfully, we still pass outcome to output in same way. But output decides to inform streamHandler due to outcome.success = False. 
 * Division of labour: Main program decides on what to do (e.g. downloads, quitting, skipping etc.), output decides on output.
 
+## CLI Options
+* There should be three output levels that apply equally to stream and file:
+   * DEBUG mode: All events
+   * INFO mode: Changes
+   * ERROR mode: Only error events
+* There should be a single parameter (-q/--quiet( that turns on and off the streamhandler regardless of output level. Thus DEBUG + quiet is an option but It will not produce any output at all unless file logging is enabled.
+
 ## Logging module
 * Rather than attaching logger to custom output instance could we do it the other way round?
 * If we attach custom output to logger instance will the custom output object be accessible in the same way that the logger methods are?
