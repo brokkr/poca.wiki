@@ -29,6 +29,7 @@
 ### Logging
 * Create a separate logger for file logging. A separate handler/formatter is not enough if we want to create a distinct output (color?)
 * Download output is not handled by logging instance -> no output in file log
+* File logging should be [rotated](http://stackoverflow.com/questions/24505145/how-to-limit-log-file-size-in-python)
 
 ### Code
 * Extensive logger.debug use along with command line option to get debug info
