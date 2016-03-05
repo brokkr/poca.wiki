@@ -40,6 +40,7 @@
 ### site specifics
 * BBC Newshour entry lengths are wrongly listed, making them 'stop' at 69% download
 * The Bugle's old [The Times feed](http://podcast.timesonline.co.uk/rss/thebuglemp3.rss) - and maybe iTunes-oriented feeds in general - do not have entry.ids (amongst other things?) Should we target this (these?) and devise alternate ways?
+* Soundcloud feeds do not supply file extensions in entry files names so currently files do not get a file extension. Which means that most audio players do not see them. Example: [No such thing as a fish](http://feeds.soundcloud.com/users/soundcloud:users:11400353/sounds.rss?#)
 
 ### Specifics
 * ~~Test that all required options for each subscription is set - simiar to settings check~~
