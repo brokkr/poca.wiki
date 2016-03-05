@@ -26,6 +26,9 @@
 * Fewer required options, more defaults
 * Default download directory (use os to get user home and replace default)
 
+### Logging
+* Create a separate logger for file logging. A separate handler/formatter is not enough if we want to create a distinct output (color?)
+
 ### Code
 * Extensive logger.debug use along with command line option to get debug info
 * Fewer assumptions, more try except.
