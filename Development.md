@@ -28,6 +28,7 @@
 
 ### Logging
 * Create a separate logger for file logging. A separate handler/formatter is not enough if we want to create a distinct output (color?)
+* Download output is not handled by logging instance -> no output in file log
 
 ### Code
 * Extensive logger.debug use along with command line option to get debug info
