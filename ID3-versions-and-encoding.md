@@ -1,3 +1,0 @@
-# ID3 versions and encoding
-
-In short, the advantage of using version 2.4 is that it allows for using utf8 encoding. The disadvantage is that a lot of hardware (e.g. the Sandisk Sansa Clip models) and software (including all Windows operating systems) still does not recognise version 2.4, only 2.3. If all this means nothing to you and your podcasts are in English or another Western European language, you can safely leave the settings to their defaults. If not you might try changing **id3version** to 2.4 and encoding to **utf8** and test it with your mp3 player.
