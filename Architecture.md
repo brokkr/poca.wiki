@@ -1,13 +1,4 @@
-> “StrexCorp Synernists Inc., majority shareholder of J.P.’s OJ, Ltd., is recalling all oranges and juices due to…”
-
-> And here there’s just a dark red smudge across the words.
-
-> “StrexCorp apologizes for any inconveniences, disappearances, lethargy, and/or multiplicity you may have experienced.”
-
-> _-- Welcome to Night Vale: Episode 38 - Orange Grove_
-
-
-### Processing
+## Processing
 
 The processing of each subscription channel needs to deal with two different information sources, the feed and locally stored information (from an earlier feed grab). Then the processing needs to answer two questions for each entry:
 
