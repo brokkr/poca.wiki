@@ -9,8 +9,8 @@
 * Testing...
 
 ## Timeline
-* 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads)
-* 0.3.1: Nicer output, possibly colors
+* 0.3: Push to master branch of new architecture. Basic functionality supported (i.e. no metadata manipulation, basic silent and non-silent downloads, file logging)
+* 0.3.1: Revised output handling
 * 0.3.2: Debug output option, awareness of info-error-critical levels
 * 0.4: ID3 tagging reimplemented using mutagen. Includes id3 version and encoding preferences and extensive frame override support. 
 * 0.5: Renaming files from tags and/or podcast metadata.
@@ -42,7 +42,7 @@
 * The Bugle's old [The Times feed](http://podcast.timesonline.co.uk/rss/thebuglemp3.rss) - and maybe iTunes-oriented feeds in general - do not have entry.ids (amongst other things?) Should we target this (these?) and devise alternate ways?
 
 ### Specifics
-* Test that all required options for each subscription is set - simiar to settings check
+* ~~Test that all required options for each subscription is set - simiar to settings check~~
 * Check to see if feed has  changed since last time before processing
 * Due to using sets, to-be-removed entries are listed in random order. It doesn't matter in which order they are deleted but it looks kinda sloppy listing them randomly.
 * Documentation: Update man file
