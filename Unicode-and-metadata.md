@@ -1,9 +1,3 @@
-# Testing
-Before hitting 0.2 I want to make sure that mutagen is working correctly. For any id3 issues we need to 
-* be able to handle most use cases
-* catch/ignore any outlier errors. 
-* commuicate problems to the user
-
 ## Mutagen
 * ~~Test that non-mp3 files don't throw errors, regardless of metadata settings (linux voice has an ogg-podcast)~~ Ogg files download and are not harmed regardless of metadata settings
 * Test that creation of id3 headers work properly
