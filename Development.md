@@ -33,7 +33,7 @@
 
 ### Code
 * Extensive logger.debug use along with command line option to get debug info
-* Fewer assumptions, more try except.
+* ~~Fewer assumptions, more try except.~~
 * Port to Python 3
 
 ### site specifics
