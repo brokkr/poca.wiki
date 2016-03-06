@@ -19,6 +19,7 @@
 Subscription editing via the command line. Default suggestions (i.e. title) are presented to user. 
 * Podcast search engine inclusion: Add new subscription from the command line by searching for the title. 
 * Renaming files from tags and/or podcast metadata.
+* Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions
 
 ## Issues
 
