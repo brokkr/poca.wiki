@@ -55,3 +55,4 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 * Check to see if feed has  changed since last time before processing
 * Due to using sets, to-be-removed entries are listed in random order. It doesn't matter in which order they are deleted but it looks kinda sloppy listing them randomly.
 * Documentation: Update man file
+* get_size doesn't check for poca_size. This is not normally a problem because the length is in the enclosure but itunes *ptew* does not include bytesize so we always have to check using urlopen.info() That slows things down a bit.
