@@ -24,7 +24,7 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 
 ### Logging
 * Create a separate logger for file logging. A separate handler/formatter is not enough if we want to create a distinct output (no color? less filler?)
-* This may require moving all output filler to output module and creating functions for each output type that is merely fed variables (title, size, etc.)
+* This may require moving all output filler to output module and creating functions for each output type that is merely fed variables (title, size, etc.). See [this page](https://github.com/brokkr/poca/wiki/Output) for how that would work.
 * Download output is not handled by logging instance -> no output in file log
 * File logging should be [rotated](http://stackoverflow.com/questions/24505145/how-to-limit-log-file-size-in-python)
 
