@@ -1,6 +1,6 @@
 ## Planned releases
 * 0.3.1: Revised output handling, debug output option, awareness of info-error-critical levels
-* 0.4: ID3 tagging reimplemented using mutagen. 
+* 0.4: ID3 tagging reimplemented using [mutagen](https://github.com/brokkr/poca/wiki/Unicode-and-metadata). 
 
 ## Possible features
 * Maximum can be specified as space and/or number of episodes or left out entirely.
