@@ -23,9 +23,13 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 ## Issues
 
 ### Configuration
-* Check conf version number 
-* Fewer required options, more defaults
-* Default download directory (use os to get user home and replace default)
+* Older versions of configuration mya not work with newer versions of the program -> 
+  * Check conf version number 
+* Missing or invalid text in settings can cause crashes ->
+  * Check content as well as tag in config
+  * Guess at content as long as url is present?
+* User may not realise that default download is on /tmp ->
+  * use os to get user home and replace default
 
 ### Logging
 * Create a separate logger for file logging. A separate handler/formatter is not enough if we want to create a distinct output (no color? less filler?)
