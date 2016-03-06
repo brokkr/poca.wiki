@@ -20,6 +20,7 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 * Podcast search engine inclusion: Add new subscription from the command line by searching for the title. 
 * Renaming files from tags and/or podcast metadata.
 * Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions
+* Working your way through: When a narrative podcast - e.g. Welcome to Night Vale, has a large back archive, you'll want to start at the beginning and work your way through. We need a setting that will give you the first ten episodes and then when you send the signal, it will replace those with the next ten and so forth.
 
 ## Issues
 
@@ -47,6 +48,7 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 * BBC Newshour entry lengths are wrongly listed, making them 'stop' at 69% download
 * The Bugle's old [The Times feed](http://podcast.timesonline.co.uk/rss/thebuglemp3.rss) - and maybe iTunes-oriented feeds in general - do not have entry.ids (amongst other things?) Should we target this (these?) and devise alternate ways?
 * Soundcloud feeds do not supply file extensions in entry files names so currently files do not get a file extension. Which means that most audio players do not see them. Example: [No such thing as a fish](http://feeds.soundcloud.com/users/soundcloud:users:11400353/sounds.rss?#)
+* [The hidden almanac](http://www.hiddenalmanac.com/feed/podcast/) causes the 'something went wrong' message to show. Investigate.
 
 ### Specifics
 * ~~Test that all required options for each subscription is set - simiar to settings check~~
