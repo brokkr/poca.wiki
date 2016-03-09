@@ -31,7 +31,10 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 ### Code
 * Extensive logger.debug use along with command line option to get debug info
 * ~~Fewer assumptions, more try except.~~
-* Port to Python 3
+* ~~Port to Python 3~~
+
+### Download
+* 'if not buffer: break' means that we will abandon any downloads that time out withut getting anything in the buffer and move on to the next one
 
 ### site specifics
 * BBC Newshour entry lengths are wrongly listed, making them 'stop' at 69% download
