@@ -34,7 +34,13 @@ Subscription editing via the command line. Default suggestions (i.e. title) are 
 * ~~Port to Python 3~~
 
 ### Download
-* 'if not buffer: break' means that we will abandon any downloads that time out withut getting anything in the buffer and move on to the next one
+* Download needs to fokcus more on functionality and less on presentation. User needs to know download is jappening but more important is that failed downloads aren't allowed to bog down system or confuse the db.
+* 'if not buffer: break' means that we will abandon any downloads that time out withut getting anything in the buffer and move on to the next one. The halfdownloaded file will be accepted as a legitimate and complete file. 
+* Requirements for a new downloader:
+  * Simpler: The current is a bit complicated
+  * Output to logger: The current presents it's own separate output.
+  * Progress: maybe we don't need a progress meter - just some way to tell that the download is alive and happening. A 'graphical' meter, gradually filling up may actually work better than the 'overwrite the old line' approach. Maybe something like [##########] graually extending from left to right? Problem: logging can't output anything but compelte lines. Solution: Drop the streamhandler and revert to print. Create your own output class and attempt the attach to logger idea so it's omnipresent. That would also solve the problem of discrimnating between stream and file.
+  * Distinguish between "file doesn't exist" and "file exists but we can't get at it due to network problems". If it's the former, skip it and move on (or reëvaluate the wanted list?) If it's the latter 
 
 ### site specifics
 * BBC Newshour entry lengths are wrongly listed, making them 'stop' at 69% download
