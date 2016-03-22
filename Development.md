@@ -8,8 +8,9 @@
 Subscription editing via the command line. Default suggestions (i.e. title) are presented to user. 
 * Podcast search engine inclusion: Add new subscription from the command line by searching for the title. 
 * Renaming files from tags and/or podcast metadata.
-* Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions
+* Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions, filling in the blanks with defaults.
 * Working your way through: When a narrative podcast - e.g. Welcome to Night Vale, has a large back archive, you'll want to start at the beginning and work your way through. We need a setting that will give you the first ten episodes and then when you send the signal, it will replace those with the next ten and so forth.
+* Filtering: Some feed mix various content, e.g. short news bulletins and longer news broadcasts. Some kind of filter on the entry, optionally with regexing, would help.
 
 ## Issues
 
