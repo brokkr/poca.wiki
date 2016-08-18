@@ -28,7 +28,5 @@ Not checking for:
 
 
 Not checking for:
-* We get outcome but do not investigate it when saving jar file the first time
-* pickle.load(f) can result in UnpicklingError if used on a non-pickle file
 * 
 
