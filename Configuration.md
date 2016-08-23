@@ -21,12 +21,9 @@ Settings allows you to configure three aspects of how poca works:
         |         |--- ...
     etc.
 ```
-* **metadata**: **NOT CURRENTLY IN USE** Metadata refers to the id3 headers of (mostly) mp3 files that contain information about such things as title, artist, album, genre etc. Poca allows for modifying the id3 header of the downloaded file by setting override values on a subscription basis. Within the 'settings' context the three metadata options allow you to choose what format poca should use when writing id3 headers.  
-    * What version of ID3 should be used? **id3version** has the valid values **2.3** and **2.4**
-    * Should we use unicode in the id3 tag? **id3unicode** has the valid values **yes** and **no**. **yes** means utf16 when **id3version** is **2.3** and utf8 when using version **2.4**. **no** means that latin1 will be used as encoding.  
+* **metadata**: Metadata refers to the id3 headers of mp3 files that contain information about such things as title, artist, album, genre etc. Poca allows for modifying the id3 header of the downloaded file by setting override values on a subscription basis. Within the 'settings' context two metadata options allow you to choose what format poca should use when writing id3 headers.  Only saving as id3 v2.4 is supported from poca 0.5 and onwards.
+    * Should we use unicode in the id3 tag? **id3encoding** has the valid values **latin1** and **utf8**.
     * Should ID3v1 tags be remove? **id3removev1** has the valid values **yes** and **no**.
-
-* **mail_account**: **NOT CURRENTLY IN USE** Intended to setup a mail configuration so that poca can inform of any errors encountered by email. Useful if the program is running as a cron job and so problems would only be noticed when podcasts failed to update.
 
 ## Subscriptions
 Each **subscription** is created as an element under the **subscriptions** element. The structure of a subscription element is as follows:
