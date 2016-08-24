@@ -8,7 +8,7 @@
 * Filtering: Some feed mix various content, e.g. short news bulletins and longer news broadcasts. Some kind of filter on the entry, optionally with regexing, would help.
 * Making it work with other kinds of media, e.g. images from unsplash for wallpaper switching. 
 
-## Issues
+## Issues?
 
 ### Configuration
 * Missing or invalid text in settings can cause crashes ->
@@ -17,9 +17,5 @@
 * User may not realise that default download is on /tmp ->
   * use os to get user home and replace default
 
-### site specifics
-* The Bugle's old [The Times feed](http://podcast.timesonline.co.uk/rss/thebuglemp3.rss) - and maybe iTunes-oriented feeds in general - do not have entry.ids (amongst other things?) Should we target this (these?) and devise alternate ways?
-* [The hidden almanac](http://www.hiddenalmanac.com/feed/podcast/) causes the 'Download failed' message on all entries. Investigate.
-
-### Specifics
-* Due to using sets, to-be-removed entries are listed in random order. It doesn't matter in which order they are deleted but it looks kinda sloppy listing them randomly.
+### Site specifics
+* [The hidden almanac](http://www.hiddenalmanac.com/feed/podcast/) causes the 'Download failed' message on all entries. This is due to either urllib or python3 being rejected as clients by the server. Seems kinda ridiculous and I don't suspect that many adapt this trategy. It does however raise the question if urllib should be retired in favour of something more modern, like requests.
