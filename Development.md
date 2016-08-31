@@ -1,5 +1,18 @@
-## Planned releases
-* 0.5: Complete port to Python 3, revised cli and log output, mp3 tagging reimplemented
+## Planned release (0.6)
+For 0.6 the following enhancements are planned:
+ * Limit by number of files as well as size
+ * Ogg file support
+ * Basic option to rename files based on various factors
+
+## Old releases
+### Release 0.5
+* Completed port to Python 3
+* Completely revised and simplified stream and log output
+* Mp3 tagging reimplemented
+* New download function with proper timeouts
+
+### Release 0.4
+ * Reduced functionality port to Python3
 
 ## Ideas
 * See Issues with the enhancement tag for list of _planned_ features in future releases (when or if they will materialise is still being debated :-)
