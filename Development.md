@@ -1,8 +1,8 @@
 ## Planned release (0.6)
 For 0.6 the following enhancements are planned:
- * Limit by number of files as well as size
- * Ogg file support
- * Basic option to rename files based on various factors
+ * Limit by number of files as well as size ([issue #14](/brokkr/poca/issues/14))
+ * Ogg file support ([issue #18](/brokkr/poca/issues/18))
+ * Basic option to rename files based on various factors ([issue #16](/brokkr/poca/issues/16))
 
 ## Old releases
 ### Release 0.5
