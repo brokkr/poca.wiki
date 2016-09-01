@@ -20,6 +20,7 @@ For 0.6 the following enhancements are planned:
 * Working your way through: When a narrative podcast - e.g. Welcome to Night Vale, has a large back archive, you'll want to start at the beginning and work your way through. We need a setting that will give you the first ten episodes and then when you send the signal, it will replace those with the next ten and so forth.
 * Filtering: Some feed mix various content, e.g. short news bulletins and longer news broadcasts. Some kind of filter on the entry, optionally with regexing, would help.
 * Making it work with other kinds of media, e.g. images from unsplash for wallpaper switching. 
+* CLI argument to only update named feed(s)
 
 ## Issues?
 
