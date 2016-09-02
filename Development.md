@@ -2,7 +2,7 @@
 For 0.6 the following enhancements are planned:
  * Limit by number of files as well as size ([issue #14](/brokkr/poca/issues/14))
  * Basic option to rename files based on various factors ([issue #16](/brokkr/poca/issues/16))
- * Working your way through: When a narrative podcast - e.g. Welcome to Night Vale, has a large back archive, you'll want to start at the beginning and work your way through. We need a setting that will give you the first ten episodes and then when you send the signal, it will replace those with the next ten and so forth.
+ * From the top: Option to start podcast from the beginning ([issue #28](/brokkr/poca/issues/28))
 
 ## Old releases
 ### Release 0.5
