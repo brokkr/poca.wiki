@@ -19,7 +19,7 @@ For 0.6 the following enhancements are planned:
 ## Ideas
 * See Issues with the enhancement tag for list of _planned_ features in future releases (when or if they will materialise is still being debated :-)
 * Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions, filling in the blanks with defaults.
- * Filtering: Some feed mix various content, e.g. short news bulletins and longer news broadcasts. Some kind of filter on the entry, optionally with regexing, would help.
+* Filtering: Some feed mix various content, e.g. short news bulletins and longer news broadcasts. Some kind of filter on the entry, optionally with regexing, would help.
 * Making it work with other kinds of media, e.g. images from unsplash for wallpaper switching. 
 * CLI argument to only update named feed(s)
 * Option to download via TOR? (http://stackoverflow.com/a/2015649)
