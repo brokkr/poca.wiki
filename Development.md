@@ -31,7 +31,7 @@ For 0.6 the following enhancements are planned:
   * Check content as well as tag in config?
   * Guess at content as long as url is present?
 * User may not realise that default download is on /tmp ->
-  * use os to get user home and replace default
+  * use os to get user home and replace default?
 
 ### Site specifics
 * [The hidden almanac](http://www.hiddenalmanac.com/feed/podcast/) causes the 'Download failed' message on all entries. This is due to either urllib or python3 being rejected as clients by the server. Seems kinda ridiculous and I don't suspect that many adapt this trategy. It does however raise the question if urllib should be retired in favour of something more modern, like requests.
