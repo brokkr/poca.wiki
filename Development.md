@@ -3,7 +3,7 @@ For 0.6 the following enhancements are planned:
  * ~~Limit by number of files as well as size ([issue #14](/brokkr/poca/issues/14))~~
  * Filter entries ([issue #29](/brokkr/poca/issues/29))
  * ~~From the top: Option to start podcast from the beginning ([issue #28](/brokkr/poca/issues/28)~~
- * Cover.jpg: Download cover image from feed ([issue #25](/brokkr/poca/issues/25))
+ * ~~Cover.jpg: Download cover image from feed ([issue #25](/brokkr/poca/issues/25))~~
  * Testing for unicode exceptions in feed treatment and mp3 metadata ([issue #17](/brokkr/poca/issues/17))
 
 ## Old releases
