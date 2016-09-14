@@ -1,0 +1,16 @@
+Currently we aren't tracking anything other than the episodes that are currently on file. jar.lst and jar.dic don't know what came before, only the present set of episodes.
+
+If we are to accept user deletions we need to keep track of (user?) deleted files so they are not re-downloaded or cause trouble.
+
+One way to do that would be to add a del_lst and del_dic to jar in parallel to lst and dic.
+
+How do we avoid them? One way to view it would be as yet another filter on the combo.lst. Before any other filters (? how would this interfere with from_the_top?) we simply remove those that are in jar.del_lst.
+
+Pro:
+ * Should be fairly easy to do. Use the same lambda method as with other filters.
+ * Can be communicated to user in similar fashion to automatic deletions. Just add a 'manual deletions' line.
+
+Con:
+ * Interference with special modes like from_the_top. What happens if the user decided to remove the old episodes manually? Maybe we just apply the batch filter first? Or allow progress by deleting old episodes? That would be kinda cool: You prompt poca to download new episodes by deleting the old ones. That way you don't have to run the command line. 
+
+This all begs the question if filters should be the only way we get from Combo to Wanted. In other words should we fuse Wanted with Filtered. The price would be to abandon max_mb as that cannot be implemented as a filter. (Or can it? Maybe with reduce?)
