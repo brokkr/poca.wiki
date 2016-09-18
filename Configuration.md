@@ -21,7 +21,7 @@ The configuration file is created to be as self-explanatory as possible. It is d
 Poca allows for modifying the id3 headers of the downloaded files by setting override values on a subscription basis. Within the 'settings' context two metadata options allow you to choose what format poca should use when writing id3 headers.  Only saving as id3 v2.4 is supported from poca 0.5 and onwards.
 
 * **id3encoding** determines the encoding for the id3 header. It has the valid values **latin1** and **utf8**.
-* **id3removev1** allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**.
+* **id3removev1** allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings include id3 overrides.
 
 ## Subscriptions
 Each **subscription** is created as an element under the **subscriptions** element. The structure of a subscription element is as follows:
