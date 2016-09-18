@@ -30,6 +30,11 @@ Each **subscription** is created as an element under the **subscriptions** eleme
     <title>...</title>
     <url>...</url>
     <max_number>...</max_number>
+    <metadata>
+        <headerfield1>...</headerfield1>
+        <headerfield2>...</headerfield2>
+        <headerfield3>...</headerfield3>
+    </metadata>
     <filters>
         <filename>...</filename>
         <title>...</title>
@@ -37,11 +42,6 @@ Each **subscription** is created as an element under the **subscriptions** eleme
         <hour>...</hour>
         <after_date>...</after_date>
     </filters>
-    <metadata>
-        <headerfield1>...</headerfield1>
-        <headerfield2>...</headerfield2>
-        <headerfield3>...</headerfield3>
-    </metadata>
 </subscription>
 ```
 And here is an example of a subscription to a news in French podcast:
