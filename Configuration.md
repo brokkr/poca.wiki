@@ -30,6 +30,7 @@ Each **subscription** is created as an element under the **subscriptions** eleme
     <title>...</title>
     <url>...</url>
     <max_number>...</max_number>
+    <from_the_top>...</from_the_top>
     <metadata>
         <headerfield1>...</headerfield1>
         <headerfield2>...</headerfield2>
@@ -57,13 +58,17 @@ And here is an example of a subscription to a news in French podcast:
     </metadata>
 </subscription>
 ```
+
 * **title**: Title of show/subscription. Used only to name the subscription subdirectory under the **base_dir**, not to insert into ID3 headers. _Required_ 
 
 * **url**: The address of the RSS feed of the podcast. _Required_
 
-* **max_number**: The maximum number of episodes (integer) for the subscription to have at any one time. Only the [max_number] most recent episodes will be downloaded. If this is not set poca will - unless otherwise restricted - download all files in the feed. _Optional_ 
+* **max_number**: The maximum number of episodes (integer) for the subscription to have at any one time. Only the [max_number] most recent episodes will be downloaded. If this is not set poca will - unless otherwise restricted - download all files in the feed.  _Optional_ 
 
-* **metadata**: Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). _Optional_
+* **from_the_top** is an alternative to default mode. The latter prioritises later episodes over newer: If max_number is 4, poca will download the latest 4 episodes. If from_the_top is set to 'yes', poca will instead start at the beginning, downloading the oldest 4 episodes. To move forward in the feed, you simply delete old files (episodes 1 and 2). Poca will detect this and fill up the max_number quota with newer files (episodes 5 and 6). This is useful for audiobook-style podcasts like _Serial_ or working your way through old episodes of a newly discovered podcast. _Optional_ 
+
+* **metadata**: Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). If you do not wish to touch the id3 headers simply leave out the **metadata** element altogether. _Optional_
    * Example: The 'Savage Love' podcast has the publisher 'The Stranger' as the value of the 'artist' field. I prefer to have the name of the host as the 'artist'. This can be done by creating an `<artist>Dan Savage</artist>` element.
    * Example: If your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion by inserting a `<genre>podcast</genre>` element. 
-A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page. <br></br>If you do not wish to overwrite any metadata simply leave out the **metadata** element of your subscription and poca will not touch the id3 headers in the files of that subscription. This applies as well if the files do not use id3 headers (e.g. Ogg files).
+A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page.
+* **filters** 
