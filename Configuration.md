@@ -72,7 +72,7 @@ And here is an example of a subscription to a news in French podcast:
    * Example: The 'Savage Love' podcast has the publisher 'The Stranger' as the value of the 'artist' field. I prefer to have the name of the host as the 'artist'. This can be done by creating an `<artist>Dan Savage</artist>` element.
    * Example: If your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion by inserting a `<genre>podcast</genre>` element. 
 A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page.
-* **filters** contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED.
+* **filters** contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
    * **filename**: The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect.
       * Example: `<filename>\.mp3$</filename>` excludes the videos from Ricky Gervais' podcast.
    * **title**: The same as above, only for the title in the RSS feed (not in the music file's metadata)
