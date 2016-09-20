@@ -23,6 +23,8 @@ Poca allows for modifying the id3 headers of the downloaded files by setting ove
 * **id3encoding** determines the encoding for the id3 header. It has the valid values **latin1** and **utf8**.
 * **id3removev1** allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings include id3 overrides.
 
+* **useragent** is a fallback option. Some webmasters block download requests from certain user agents in an attempt to prevent ['scraping'](https://en.wikipedia.org/wiki/Web_scraping). This is a rather futile endeavour in any situation as it is easy if cumbersome to spoof another user agent, e.g. a browser, and a downright pointless one in a podcast situation. It's mostly unnecessary but some smaller sites may require such techniques. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). This option allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing at all.
+
 ## Subscriptions
 Each **subscription** is created as an element under the **subscriptions** element. The structure of a subscription element is as follows:
 ```
