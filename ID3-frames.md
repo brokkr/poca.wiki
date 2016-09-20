@@ -1,5 +1,5 @@
 # ID3 frames
-The following  is a list of fields that can be used when overriding values in your subscriptions by using the field names as elements under the **metadata** element in your **subscription** element. Like so:
+The following  is a list of fields that can be used when overriding values in your subscriptions by using the field names as elements under the `metadata` element in your `subscription` element. Like so:
 
     <metadata>
         <fieldname>value</fieldname>
