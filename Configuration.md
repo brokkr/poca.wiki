@@ -66,7 +66,7 @@ And here is an example of a subscription to a news in French podcast:
 * **url**: The address of the RSS feed of the podcast. 
 
 ### Optional elements
-* **max_number**: The maximum number of episodes (integer) for the subscription to have at any one time. Only the [max_number] most recent episodes will be downloaded. If this is not set poca will - unless otherwise restricted - download all files in the feed.  
+* **max_number**: The maximum number of episodes (integer) for the subscription to have at any one time. Only the [max_number] most recent episodes will be downloaded. If this is not set poca will - unless otherwise restricted - download all files in the feed. This setting replaces the `max_mb` setting in versions of poca prior to 0.6.
 
 * **from_the_top** is an alternative to default mode. The latter prioritises later episodes over newer: If `max_number` is 4, poca will download the latest 4 episodes. If from_the_top is set to 'yes', poca will instead start at the beginning, downloading the oldest 4 episodes. To move forward in the feed, you simply delete old files (episodes 1 and 2). Poca will detect this and fill up the `max_number` quota with newer files (episodes 5 and 6). This is useful for audiobook-style podcasts like _Serial_ or working your way through old episodes of a newly discovered podcast. 
 
