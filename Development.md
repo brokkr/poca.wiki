@@ -26,6 +26,10 @@ For 0.6 the following enhancements are planned:
 
 ## Issues?
 
+### Questions
+* Can max_mb be reimplemented? Using reduce?
+* Should we insert a routine that purges deleted entries no longer in the feed?
+
 ### Configuration
 * Missing or invalid text in settings can cause crashes ->
   * Check content as well as tag in config?
