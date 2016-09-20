@@ -1,2 +1,3 @@
 ## Project wiki
- Welcome to the Poca wiki. Please see the sidebar for currently maintained pages.
+
+Most features are accessed by way of the configuration file. Please see [Configuration](https://github.com/brokkr/poca/wiki/Configuration) for details.
