@@ -1,14 +1,18 @@
-## Planned release (0.6)
-For 0.6 the following enhancements are planned:
- * ~~Limit by number of files ([issue #14](/brokkr/poca/issues/14))~~
- * ~~Filter entries ([issue #29](/brokkr/poca/issues/29))~~
- * ~~From the top: Option to start podcast from the beginning ([issue #28](/brokkr/poca/issues/28)~~
- * ~~Cover.jpg: Download cover image from feed ([issue #25](/brokkr/poca/issues/25))~~
- * ~~Testing for unicode exceptions in feed treatment and mp3 metadata ([issue #17](/brokkr/poca/issues/17))~~
- * `max_mb` has been deprecated in favour of `max_number`
+## Planned release (v0.7)
+ * Log: Terse logging (skip writing about subscription if nothing has changed) ([issue #32](https://github.com/brokkr/poca/issues/32))
+ * Email logging: A sensible email logging system ([issue #26](https://github.com/brokkr/poca/issues/26))
+ * Style: Investigating Syntastic complaints ([issue #39](https://github.com/brokkr/poca/issues/39)) 
 
 ## Old releases
-### Release 0.5
+### Version 0.6
+ * Limit by number of files ([issue #14](/brokkr/poca/issues/14))
+ * Filter entries ([issue #29](/brokkr/poca/issues/29))
+ * From the top: Option to start podcast from the beginning ([issue #28](/brokkr/poca/issues/28)
+ * Cover.jpg: Download cover image from feed ([issue #25](/brokkr/poca/issues/25))
+ * Testing for unicode exceptions in feed treatment and mp3 metadata ([issue #17](/brokkr/poca/issues/17))
+ * `max_mb` has been deprecated in favour of `max_number`
+ * Spoofed `useragent` introduced as fallback if urllib is denied
+### Version 0.5
 * Completed port to Python 3
 * Completely revised and simplified stream and log output
 * Mp3 tagging reimplemented
