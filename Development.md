@@ -44,6 +44,7 @@ The motivation for doing so is to create a library that can be used by poca (for
 This supposed program - let's call it pocasub - shoudl have the following features:
  * add: Add a subscription by passing pocasub the feed url. the program will then ask for (confirmation of) the (doc.feed.)title and go through various other common settings.
  * remove: Remove a subscription. Either pass it a title or choose from a keyed list. Delete the xml and remove db and audio files.
+ * edit: Change some attribute of a subscription. Either name it or choose from a keyed list.
  * check: Check verbosely that the config file a) is valid XML, b) that the values comply with poca standards and c) that urls actually point to valid feeds. this is basically the standard parse routine that is run on every startup of poca.
  * filtercheck: try out a filter, see what entries are removed from the feed.
 
