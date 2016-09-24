@@ -33,7 +33,7 @@
 * Should we insert a routine that purges deleted entries no longer in the feed?
 
 ## Site specific issues
-Currently there are no weirdly misbehaving sites...
+* https://audioboom.com/channels/2399216.rss is the url that soundcloud now redirects to. It makes poca hang for what feels like minutes. Investigate?
 
 ## Current stuff
 ### Config
@@ -41,7 +41,7 @@ Config should maybe be turned into it's own module, seeing as it has the capacit
 
 The motivation for doing so is to create a library that can be used by poca (for validating and parsing) as well as a new cli program that can write, read and check the config file so as to free the user from having to muck about with the xml so much. It will still be there - and as easy to read as ever - but e.g. adding a podcast will be easier. 
 
-This supposed program - let's call it pocasub - shoudl have the following features:
+This supposed program - let's call it pocasub - should have the following features:
  * add: Add a subscription by passing pocasub the feed url. the program will then ask for (confirmation of) the (doc.feed.)title and go through various other common settings.
  * remove: Remove a subscription. Either pass it a title or choose from a keyed list. Delete the xml and remove db and audio files.
  * edit: Change some attribute of a subscription. Either name it or choose from a keyed list.
