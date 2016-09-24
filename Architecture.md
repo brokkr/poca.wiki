@@ -1,3 +1,5 @@
+_Notes to self on strange-seeming development choices, a.k.a. This is Why You Did That Stupid Thing_
+
 ## Processing
 
 The processing of each subscription channel needs to deal with two different information sources, the feed and locally stored information (from an earlier feed grab). Then the processing needs to answer two questions for each entry:
