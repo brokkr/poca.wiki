@@ -1,10 +1,10 @@
-## Planned release (v0.7)
+## Planned release ([0.7](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.7))
  * Log: Terse logging (skip writing about subscription if nothing has changed) ([issue #32](https://github.com/brokkr/poca/issues/32))
  * Email logging: A sensible email logging system ([issue #26](https://github.com/brokkr/poca/issues/26))
  * Style: Investigating Syntastic complaints ([issue #39](https://github.com/brokkr/poca/issues/39)) 
 
 ## Old releases
-### Version 0.6
+### Version [0.6](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.6)
  * Limit by number of files ([issue #14](/brokkr/poca/issues/14))
  * Filter entries ([issue #29](/brokkr/poca/issues/29))
  * From the top: Option to start podcast from the beginning ([issue #28](/brokkr/poca/issues/28))
