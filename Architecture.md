@@ -19,7 +19,7 @@ Originally poca created a new history file every time new files were downloaded.
 Therefore, rather than creating a new history file, we work with the old one, removing old entries and inserting new ones in the correct place. This 'correct place' is the entry's place - or index - in the Wanted.lst. This will insert newer files before older ones. 
 
 #### Example 1
-If the history contains two old files (jar.lst[0] and jar.lst[1]) but the wanted.lst has a new file (wanted.lst[0]) and has the two older files at wanted.lst[1] and wanted.lst[2] respectively. The new file will get _inserted_ in jar.lst at it's wanted index, i.e. 0. This will push the old files in jar.lst to the same index position as in wanted. 
+Suppose the history contains two old files (jar.lst[0] and jar.lst[1]) but the wanted.lst has a new file (wanted.lst[0]) and has the two older files at wanted.lst[1] and wanted.lst[2] respectively. The new file will get _inserted_ in jar.lst at it's wanted index, i.e. 0. This will push the old files in jar.lst to the same index position as in wanted. 
 
 Suppose further that the user has increased the max_number so that now the sub has room for 4 episodes. This will get us a further older episode with a wanted index number of 3. When this is downloaded it will then get inserted in jar.lst at position 3 - i.e. after the old episodes which are now at 1 and 2, respectively.
 
