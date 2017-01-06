@@ -4,6 +4,9 @@
  * Style: Investigating Syntastic complaints ([issue #39](https://github.com/brokkr/poca/issues/39))
  * ~~Bug fix: Hangs on feeds without entry size info ([issue #40](https://github.com/brokkr/poca/issues/40))~~
  * ~~Bug fix: Crash on entries without enclosures ([issue #41](https://github.com/brokkr/poca/issues/41))~~
+ * Various style improvements:
+   * Using named tuples for Outcome (https://pythontips.com/2015/06/06/why-should-you-use-namedtuple-instead-of-a-tuple/)
+   * ?
 
 
 ## Old releases
