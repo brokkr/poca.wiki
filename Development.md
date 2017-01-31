@@ -65,3 +65,8 @@ We should test for each of these cases for isolate the error. Also
 Note:
  * When we explicitly flushed the cache, nothing was sent. This seems to imply that the cache had already been emptied - which counts against the SmtpHandler being independently assigned to logger.
 
+Mode of operation issues:
+ * This way we get an email for every time a session encounters errors. So if there is a malfunctioning connection we end up with an email an hour. Sad!
+ * There is currently no way to turn it on/off for individual subs (Newshour comes out twice a day. I don't need emails telling me this)
+ * There is still no way to collect errors so we can react to error patterns.
+
