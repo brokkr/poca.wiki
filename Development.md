@@ -64,6 +64,7 @@ We should test for each of these cases for isolate the error. Also
 
 Note:
  * When we explicitly flushed the cache, nothing was sent. This seems to imply that the cache had already been emptied - which counts against the SmtpHandler being independently assigned to logger.
+ * See also: http://stackoverflow.com/questions/1610845/collate-output-in-python-logging-memoryhandler-with-smtphandler
 
 Mode of operation issues:
  * This way we get an email for every time a session encounters errors. So if there is a malfunctioning connection we end up with an email an hour. Sad!
