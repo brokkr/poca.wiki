@@ -53,11 +53,12 @@ This supposed program - let's call it pocasub - should have the following featur
 
 ### Email logger
 Reasons for one-entry-one-email issue:
- * MemoryHandler flushes after each entry
-    * Memoryhandler's cache is filled and so it gets flushed
-    * Memoryhandler doesn't get the correct flushlevel and so flushes on simple INFO-level entries
-    * flushonclose is triggered for each entry because somehow it is closed and reopened several times? (Note that you get an email for each entry not for each subscription)
- * Somehow SmtpHandler is assigned directly to logger
+ * ~~MemoryHandler flushes after each entry~~
+    * ~~Memoryhandler's cache is filled and so it gets flushed~~
+    * ~~Memoryhandler doesn't get the correct flushlevel and so flushes on simple INFO-level entries~~
+    * ~~flushonclose is triggered for each entry because somehow it is closed and reopened several times? (Note that you get an email for each entry not for each subscription)~~
+ * ~~Somehow SmtpHandler is assigned directly to logger~~
+ * Flushing the entries (once) results in one email per entry. This is probably why the author builds an alternative handler in the stackoverflow response.
  
 We should test for each of these cases for isolate the error. Also
  * Assign different target (stream logger) to see if the same thing happens
