@@ -70,5 +70,7 @@ Note:
 Mode of operation issues:
  * This way we get an email for every time a session encounters errors. So if there is a malfunctioning connection we end up with an email an hour. Sad!
  * There is currently no way to turn it on/off for individual subs (Newshour comes out twice a day. I don't need emails telling me this)
+   * Which begs the question: Are we missing a filter? I can filter NH if I know the hour they put out new episodes but they have changed in the past and left me with an empty feed. Also they're not that punctual so it can vary. Could we be looking for something along the lines of: On any given day, download X episodes, then no more before the next day? Like a quota thing? The downside to that implementation is that it somewhat arbitrarily grabs the first entry after midnight where you might prefer the noon-ish one? An alternative would be to relax the pubdate filter to accept either a range or a list. Quotas are nice and simple, though, if you don't want to dig into the feed. Also: Some feeds simply disregard the hour of pubdate (the only explanation for newshour putting out multiple episodes with the same 00:00 pubdate on the same day). Quotas would be a nice way to circumvent such BS.
+
  * There is still no way to collect errors so we can react to error patterns.
 
