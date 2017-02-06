@@ -7,3 +7,15 @@ The following settings are required for using email logging
 * **host**: The email server's name/address. Defaults to 'localhost' if not set.
 * **port**: The SMTP port to use. Defaults to 25 if not set.
 * **password**: The password for the SMTP server. If not set, you need to either have access to an open relay or a local server that relays anything from the local machine or network (e.g. Postfix's mynetworks)
+
+### Examples
+```
+    <email>
+         <fromaddr>me@localhost</fromaddr>
+        <toaddr>me@localhost</toaddr>
+    </email>
+```
+The very minimal configuration sends off one email for each run that produces any output. It relies on a local smtp server that accepts emails originating from the machine itself unquestioningly.
+
+
+
