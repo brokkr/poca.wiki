@@ -5,8 +5,10 @@ The following settings are required for using email logging
 * **fromaddr**: The sender address for the log emails
 * **toaddr**: The recipient address for the log emails
 * **host**: The email server's name/address. Defaults to 'localhost' if not set.
-* **port**: The SMTP port to use. Defaults to 25 if not set.
+* **starttls**: 
 * **password**: The password for the SMTP server. If not set, you need to either have access to an open relay or a local server that relays anything from the local machine or network (e.g. Postfix's mynetworks)
+
+If you intend to use a Gmail address, please be aware that you'll need to allow access for '[insecure apps](https://support.google.com/accounts/answer/6010255)' in order for password authentication over STARTTLS to work. 
 
 ### Examples
 ```
