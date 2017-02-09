@@ -1,5 +1,3 @@
-# Configuration - the poca.xml file
-
 The `poca.xml` file contains all poca's general and subscription specific configuration. To get started simply run `poca` once to get a basic config file placed in `~/.poca`. The file contains a few preselected podcast selections only for illustration purposes.
 
 The configuration file _must validate as correct XML_. If you get errors related to the configuration file, please use an online xml validation service (google 'xml validation' to find any number of such services) to check if your file validates before submitting error reports. There is no need for quotes or escaping characters, simply enter values between tags. This goes for titles, paths, regexes and urls.
