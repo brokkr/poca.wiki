@@ -1,6 +1,14 @@
 ## Structure
-The `<settings>` element contains the following options:
+The `<settings>` element contains the following required settings:
+ * `basedir`
 
+and the following optional settings:
+ * `useragent`
+ * `id3encoding`
+ * `id3removev1`
+ * `email`
+
+## Required settings
 ### base_dir
 The directory that will contain the audio files. Under this directory poca will create a subdirectory for each subscription:
 ```
@@ -14,6 +22,7 @@ The directory that will contain the audio files. Under this directory poca will 
     etc.
 ```
 
+## Optional settings
 ### useragent
 This is a fallback option. Some webmasters block download requests from certain user agents in an attempt to prevent ['scraping'](https://en.wikipedia.org/wiki/Web_scraping). This is a rather futile endeavour in any situation as it is easy if cumbersome to spoof another user agent, e.g. a browser, and a downright pointless one in a podcast situation. It's mostly unnecessary but some smaller sites may require such techniques. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). This option allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing at all. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
 
