@@ -50,25 +50,3 @@ This supposed program - let's call it pocasub - should have the following featur
  * edit: Change some attribute of a subscription. Either name it or choose from a keyed list.
  * check: Check verbosely that the config file a) is valid XML, b) that the values comply with poca standards and c) that urls actually point to valid feeds. this is basically the standard parse routine that is run on every startup of poca.
  * filtercheck: try out a filter, see what entries are removed from the feed.
-
-### Email logger
-Reasons for one-entry-one-email issue:
- * ~~MemoryHandler flushes after each entry~~
-    * ~~Memoryhandler's cache is filled and so it gets flushed~~
-    * ~~Memoryhandler doesn't get the correct flushlevel and so flushes on simple INFO-level entries~~
-    * ~~flushonclose is triggered for each entry because somehow it is closed and reopened several times? (Note that you get an email for each entry not for each subscription)~~
- * ~~Somehow SmtpHandler is assigned directly to logger~~
- * Flushing the entries (once) results in one email per entry. This is probably why the author builds an alternative handler in the stackoverflow response.
- 
-We should test for each of these cases for isolate the error. Also
- * Assign different target (stream logger) to see if the same thing happens
-
-Note:
- * When we explicitly flushed the cache, nothing was sent. This seems to imply that the cache had already been emptied - which counts against the SmtpHandler being independently assigned to logger.
- * See also: http://stackoverflow.com/questions/1610845/collate-output-in-python-logging-memoryhandler-with-smtphandler
-
-Mode of operation issues:
- * This way we get an email for every time a session encounters errors. So if there is a malfunctioning connection we end up with an email an hour. Sad!
- * There is currently no way to turn it on/off for individual subs (Newshour comes out twice a day. I don't need emails telling me this)
- * There is still no way to collect errors so we can react to error patterns.
-
