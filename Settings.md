@@ -24,3 +24,41 @@ This determines the encoding for the id3 header. It has the valid values **latin
 
 ### id3removev1
 This allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings include id3 overrides.
+
+### email
+In order to properly enable email logging (`poca -e`) you will ned a working email setup in your settings section. To keep things simple the email tag and its sub-tags will not appear in a standard auto-generated `poca.xml` file. You will need to add them manually.
+
+Email logging works similar to file logging in that poca summarizes changes to a subscription rather than listing each new/deleted episode individually. At the end of a run Poca will send off one email (if there have been sufficient changes) or none if not much has changed. See `threshold` below for details.
+
+The following settings are used:
+* **only_errors**: If set to `yes`, only errors will be logged to email. This does not affect file logging. If set to `no` all the notifications you find in the file log will go into the log emails as well (episodes downloaded, removed, user deleted etc.). _Default is `no`._
+* **threshold**: The number of entries required before an email is sent. At the end of the run the number of logged entries is compared to the `threshold` value and if it is equal to or greater than that number, the logged entries are emailed off and the cache is cleared. Otherwise the entries are saved to the cache and included next time Poca runs. So a value of 1 means that a run that produces any entries (or errors if only_errors is set) will fire off an email. A run that produces 56 entries will likewise fire off a single email. A run that produces no entries will not result in an email. Increasing this setting is mostly useful in combination with **only_errors**. By setting a threshold of say 20 or 30, you will get notified when your subscriptions consistently produce errors but not (instantly) when a server is merely offline for an hour or a single request gets lost. _Default is `1`_.
+* **fromaddr**: The sender address for the log emails. _No default_
+* **toaddr**: The recipient address for the log emails. _No default_
+* **host**: The email server's name/address. _Default is `localhost`_.
+* **starttls**: To keep things simple Poca only accepts two kinds of setup: Either you relay without authentication on port 25 (probably only local servers) or you do submission with STARTTLS on port 587. Enter `yes` for the latter, `no` for the former. Choosing `yes` will require a `<password>` entry (see below), choosing `no` will not. Default is `no`.
+* **password**: The password for the SMTP server. Only used with STARTTLS set to `yes`.
+
+If you intend to use a Gmail account for this purpose, please be aware that you'll need to allow access for [insecure apps](https://support.google.com/accounts/answer/6010255) in order for password authentication over STARTTLS to work. 
+
+#### Examples
+```
+    <email>
+        <fromaddr>me@localhost</fromaddr>
+        <toaddr>me@localhost</toaddr>
+    </email>
+```
+The very minimal configuration sends off one email for each run that produces any output. It relies on a local smtp server that accepts emails originating from the machine itself unquestioningly.
+
+```
+    <email>
+        <only_error>yes</only_error>
+        <threshold>20</threshold>
+        <host>smtp.gmail.com</host>
+        <starttls>yes</starttls>
+        <password>123456</password>
+        <fromaddr>mypocainstance@gmail.com</fromaddr>
+        <toaddr>me@hotmail.com</toaddr>
+    </email>
+```
+The full STARTTLS setup overriding defaults. It will only inform us of errors and when at least 20 have been logged, either in a single run or over multiple runs. It will authenticate over STARTTLS (the standard login/password way of authenticating when using any email client) and send your password over an encrypted channel to gmail.com. Do note that even though the password is only transmitted over encrypted channels, it is plaintext on your machine, so think about what account you use for this purpose.
