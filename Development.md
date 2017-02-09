@@ -5,7 +5,6 @@
  * ~~Bug fix: Hangs on feeds without entry size info ([issue #40](https://github.com/brokkr/poca/issues/40))~~
  * ~~Bug fix: Crash on entries without enclosures ([issue #41](https://github.com/brokkr/poca/issues/41))~~
  * ~~Style: Using named tuples for Outcome (https://pythontips.com/2015/06/06/why-should-you-use-namedtuple-instead-of-a-tuple/)~~
- * Filters: Add per-day-quota filter ([issue #46](https://github.com/brokkr/poca/issues/46))
 
 
 ## Old releases
