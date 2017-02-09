@@ -20,19 +20,7 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
     </filters>
 </subscription>
 ```
-And here is an example of a subscription to a news in French podcast:
-```
-<subscription>
-    <title>francais facile</title>
-    <url>http://www.rfi.fr/radiofr/podcast/journalFrancaisFacile.xml</url>
-    <max_number>3</max_number>
-    <metadata>
-        <artist>Radio France Internationale</artist>
-        <album>Journal en français facile</album>
-        <genre>podcast</genre>
-    </metadata>
-</subscription>
-```
+
 ## Required elements
 ### title
 Title of show/subscription. Used only to name the subscription subdirectory under the **base_dir**, not to insert into ID3 headers. 
@@ -65,3 +53,18 @@ The filters element should contains one or more of the following tags that filte
    * Example: `<weekday>024</weekday>` to get Monday, Wednesday, and Friday episodes.
  * **after_date**: Only includes episodes published on or at a later time than the specified date. Format is YYYY-MM-DD. This is useful is you don't want to restrict the `max_number` of the subscription but still avoid downloading the entire back catalogue.
    * Example: `<after_date>2016-08-23</after_date>` will ignore all episodes published before August 23rd 2016.
+
+## Example
+Here is an example of a subscription to a news in French podcast:
+```
+<subscription>
+    <title>francais facile</title>
+    <url>http://www.rfi.fr/radiofr/podcast/journalFrancaisFacile.xml</url>
+    <max_number>3</max_number>
+    <metadata>
+        <artist>Radio France Internationale</artist>
+        <album>Journal en français facile</album>
+        <genre>podcast</genre>
+    </metadata>
+</subscription>
+```
