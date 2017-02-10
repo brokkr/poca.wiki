@@ -1,6 +1,6 @@
 ## Planned release ([0.7](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.7))
  * ~~Log: Terse logging (skip writing about subscription if nothing has changed) ([issue #32](https://github.com/brokkr/poca/issues/32))~~
- * Email logging: A sensible email logging system ([issue #26](https://github.com/brokkr/poca/issues/26))
+ * ~~Email logging: A sensible email logging system ([issue #26](https://github.com/brokkr/poca/issues/26))~~
  * ~~Style: Investigating Syntastic complaints ([issue #39](https://github.com/brokkr/poca/issues/39))~~
  * ~~Bug fix: Hangs on feeds without entry size info ([issue #40](https://github.com/brokkr/poca/issues/40))~~
  * ~~Bug fix: Crash on entries without enclosures ([issue #41](https://github.com/brokkr/poca/issues/41))~~
