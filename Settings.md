@@ -36,7 +36,7 @@ This allows you to remove id3v1 headers (if any exist) from the files. It has th
 
 ### email
 [ _added in version 0.7_ ]
-In order to properly enable email logging (`poca -e`) you will ned a working email setup in your settings section. To keep things simple the email tag and its sub-tags will not appear in a standard auto-generated `poca.xml` file. You will need to add them manually.
+In order to properly enable email logging (`poca -e`) you will need a working email setup in your settings section. To keep things simple the email tag and its sub-tags will not appear in a standard auto-generated `poca.xml` file. You will need to add them manually.
 
 Email logging works similar to file logging in that poca summarizes changes to a subscription rather than listing each new/deleted episode individually. At the end of a run Poca will send off one email (if there have been sufficient changes) or none if not much has changed. See `threshold` below for details.
 
