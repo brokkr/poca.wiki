@@ -43,7 +43,7 @@ A list of all the field names that poca recognises can be found on the [ID3 fram
 
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
- * **filename**: The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect.
+ * **filename**: The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect.
    * Example: `<filename>\.mp3$</filename>` excludes the videos from Ricky Gervais' podcast.
  * **title**: The same as above, only for the title in the RSS feed (not in the music file's metadata)
    * Example: `<title>Wires</title>` only gets the 'Within the Wires' episodes from the Welcome to Nightvale feed.
