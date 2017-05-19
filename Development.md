@@ -47,4 +47,8 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 ## Site specific issues
 * Nothing at the moment :-)
 
-
+## To Do
+* Test config-parsing and unicode ([issue #56](https://github.com/brokkr/poca/issues/56))
+* Break poca-subscribe
+* Break config parsing
+* Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49)) 
