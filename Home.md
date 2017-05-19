@@ -1,5 +1,12 @@
 ## Project wiki
 
-Most features are accessed by way of the configuration file. Please see [Configuration](https://github.com/brokkr/poca/wiki/Configuration) for details.
+The poca package consists of three parts:
+ * **poca**: an executable that updates podcasts
+ * **poca-subscribe**: a tool to help organise and manage subscriptions
+ * **poco**: a Python library. Only of interest if you want to poke around in the inner workings.
 
-To see features under development or consideration, please see the [Development](https://github.com/brokkr/poca/wiki/Development) page or more specifically (and up-to-date) the milestone pages for the future [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8) release.
+`poca`, the executable, is simply run by typing in the command, once installed. See `poca --help` or `man poca` for a few straightforward parameters and flags. Most of the advanced features are accessed by way of the configuration file. Please see [Configuration](https://github.com/brokkr/poca/wiki/Configuration) for details.
+
+`poca-subscribe` can help with managing subscriptions - adding, deleting and sorting - without having to edit the configuration file manually. Please see [poca-subscribe](https://github.com/brokkr/poca/wiki/poca-subscribe) for details.
+
+To see features under development or consideration, please see the [Development](https://github.com/brokkr/poca/wiki/Development) page or more specifically (and up-to-date) the milestone pages for the future [0.9](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.9) release.
