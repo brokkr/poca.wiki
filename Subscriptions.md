@@ -41,23 +41,42 @@ Each element under **metadata** is a field in the id3 header that should be over
  * Example: If your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion by inserting a `<genre>podcast</genre>` element. 
 A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page.
 
+### Attributes
+Each subscription tag can have two optional attributes:
+#### category
+Setting a category will sort the outputted list of poca-subscribe's `list` command into groups, each category being grouped together. Example: 
+
+`<subscription category="news">...</subscription>`
+#### state
+The state attribute has two valid settings: `active` and `inactive`. If a subscription does not have the attribute it is counted as being active. Active subscriptions are updated as normal. Inactive subscriptions are passed over when poca is run. Additionally, setting a subscription's state to inactive using poca-subscribe's `toggle` command will delete old audio files. Example:
+
+`<subscription state="inactive">...</subscription>`
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
- * **filename**: The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect.
-   * Example: `<filename>\.mp3$</filename>` excludes the videos from Ricky Gervais' podcast.
- * **title**: The same as above, only for the title in the RSS feed (not in the music file's metadata)
-   * Example: `<title>Wires</title>` only gets the 'Within the Wires' episodes from the Welcome to Nightvale feed.
- * **hour**: The hour (24h-format) at which the entry was published. This is useful for podcasts that put out more episodes a day than you need, e.g. news broadcasts. 
-   * Example: `<hour>21</hour>` only gives you the evening edition of BBC's Newshour.
- * **weekday**: Excludes all episodes not published on the specified weekdays. Each weekday to be included is written as a single digit where Monday is 0, Tuesday is 1, etc, up to 6 for Sunday. 
-   * Example: `<weekday>024</weekday>` to get Monday, Wednesday, and Friday episodes.
- * **after_date**: Only includes episodes published on or at a later time than the specified date. Format is YYYY-MM-DD. This is useful is you don't want to restrict the `max_number` of the subscription but still avoid downloading the entire back catalogue.
-   * Example: `<after_date>2016-08-23</after_date>` will ignore all episodes published before August 23rd 2016.
+#### filename
+The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect. Example: 
 
+`<filename>\.mp3$</filename>` excludes the videos from Ricky Gervais' podcast.
+#### title
+The same as above, only for the title in the RSS feed (not in the music file's metadata). Example: 
+
+`<title>Wires</title>` only gets the 'Within the Wires' episodes from the Welcome to Nightvale feed.
+#### hour
+The hour (24h-format) at which the entry was published. This is useful for podcasts that put out more episodes a day than you need, e.g. news broadcasts. Example:
+
+`<hour>21</hour>` only gives you the evening edition of BBC's Newshour.
+#### weekday
+Excludes all episodes not published on the specified weekdays. Each weekday to be included is written as a single digit where Monday is 0, Tuesday is 1, etc, up to 6 for Sunday. Example
+
+`<weekday>024</weekday>` to get Monday, Wednesday, and Friday episodes.
+#### after_date
+Only includes episodes published on or at a later time than the specified date. Format is YYYY-MM-DD. This is useful is you don't want to restrict the `max_number` of the subscription but still avoid downloading the entire back catalogue. Example:
+
+`<after_date>2016-08-23</after_date>` will ignore all episodes published before August 23rd 2016.
 ## Example
 Here is an example of a subscription to a news in French podcast:
 ```
-<subscription>
+<subscription category="news">
     <title>francais facile</title>
     <url>http://www.rfi.fr/radiofr/podcast/journalFrancaisFacile.xml</url>
     <max_number>3</max_number>
