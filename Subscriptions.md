@@ -29,6 +29,8 @@ Title of show/subscription. Used only to name the subscription subdirectory unde
 The address of the RSS feed of the podcast. 
 
 ## Optional elements
+Note that all optional elements in a subscription can also be added to the `<defaults>` section to be aplied globally.
+
 ### max_number
 The maximum number of episodes (integer) for the subscription to have at any one time. Only the [max_number] most recent episodes will be downloaded. If this is not set poca will - unless otherwise restricted - download all files in the feed. This setting replaces the `max_mb` setting in versions of poca prior to 0.6.
 
