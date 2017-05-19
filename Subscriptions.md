@@ -1,7 +1,7 @@
-##Structure
+## Structure
 Each `<subscription>` is created as an element under the `<subscriptions>` element. The structure of a subscription element is as follows:
 ```
-<subscription>
+<subscription category="..." state="...">
     <title>...</title>
     <url>...</url>
     <max_number>...</max_number>
