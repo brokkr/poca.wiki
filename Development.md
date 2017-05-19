@@ -1,10 +1,15 @@
 ## Planned release ([0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8))
- * Config overhaul 
- * Global sub settings and defaults
- * CLI tool to manage subscriptions
+ * Metadata, metadata, metadata 
+ * 'Preview' feed in poca-subscribe's add command
+ * Ogg support, oggdamnit.
 
 ## Old releases
-### Version ([0.7](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.7))
+## Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
+ * Greatly simplified configuration parsing with lxml (new dependency)
+ * System defaults in case of missing or bad config and user set global subscription defaults, like setting  max_number to 3 unless overridden on a sub-specific basis.
+ * poca-subscribe is a new cli tool to manage subscriptions
+
+### Version [0.7](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.7)
  * Log: Terse logging (skip writing about subscription if nothing has changed) ([issue #32](https://github.com/brokkr/poca/issues/32))
  * Email logging: A sensible email logging system ([issue #26](https://github.com/brokkr/poca/issues/26))
  * Style: Investigating Syntastic complaints ([issue #39](https://github.com/brokkr/poca/issues/39))
