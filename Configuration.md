@@ -2,7 +2,7 @@ The `poca.xml` file contains all poca's general and subscription specific config
 
 The configuration file _must validate as correct XML_. If you get errors related to the configuration file, please use an online xml validation service (google 'xml validation' to find any number of such services) to check if your file validates before submitting error reports. There is no need for quotes or escaping characters, simply enter values between tags. This goes for titles, paths, regexes and urls.
 
-The configuration file is created to be as self-explanatory as possible. It is divided into two main parts:
+The configuration file is created to be as self-explanatory as possible. It is divided into three main parts:
 
  * [Settings](https://github.com/brokkr/poca/wiki/Settings)
  * Defaults
