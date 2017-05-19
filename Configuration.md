@@ -5,7 +5,8 @@ The configuration file _must validate as correct XML_. If you get errors related
 The configuration file is created to be as self-explanatory as possible. It is divided into two main parts:
 
  * [Settings](https://github.com/brokkr/poca/wiki/Settings)
+ * Defaults
  * [Subscriptions](https://github.com/brokkr/poca/wiki/Subscriptions)
 
-Settings contains general settings, while subscriptions contains a list of all the podcasts you want to subscribe to. Please see their respective pages for more information.
+Settings contains general settings, while subscriptions contains a list of all the podcasts you want to subscribe to. Options in Defaults are similar to those in Subscriptions, only they apply globally, to all subscriptions. Please see the linked pages for more information.
 
