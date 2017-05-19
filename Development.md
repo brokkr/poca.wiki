@@ -4,7 +4,7 @@
  * Ogg support, oggdamnit.
 
 ## Old releases
-## Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
+### Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
  * Greatly simplified configuration parsing with lxml (new dependency)
  * System defaults in case of missing or bad config and user set global subscription defaults, like setting  max_number to 3 unless overridden on a sub-specific basis.
  * poca-subscribe is a new cli tool to manage subscriptions
