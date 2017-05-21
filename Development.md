@@ -52,4 +52,6 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * Expand poca-subscribe list with state, maxnumber, from-the-top
 * ~~Break poca-subscribe~~
 * ~~Break config parsing~~
+* Check feed failure logging ([issue #48](https://github.com/brokkr/poca/issues/48))
+* Check if email logging still works
 * Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49)) 
