@@ -62,7 +62,7 @@ The very minimal configuration sends off one email for each run that produces an
 
 ```
     <email>
-        <only_error>yes</only_error>
+        <only_errors>yes</only_errors>
         <threshold>20</threshold>
         <host>smtp.gmail.com</host>
         <starttls>yes</starttls>
