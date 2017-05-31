@@ -1,8 +1,8 @@
 ## Planned release ([0.9](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8))
- * Metadata, metadata, metadata 
- * (identify common metadata issues with derailleur.postproc)
+ * ~~'Artificial' track numbers~~ ([issue #43](https://github.com/brokkr/poca/issues/43))
+ * ~~Support for tagging with other formats than mp3: Ogg, opus, mp4, flac, ...~~ ([issue #18](https://github.com/brokkr/poca/issues/18))
+ * ~~Reintroduced support for id3v2.3~~
  * 'Preview' feed in poca-subscribe's add command
- * Ogg support, oggdamnit.
 
 ## Old releases
 ### Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
