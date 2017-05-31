@@ -45,10 +45,14 @@ This is an alternative to default mode. The latter prioritises later episodes ov
 Track numbers in podcasts are hit or miss. Some include them, some don't. Most players will then simply play the files in the order of filenames. If you want to ensure that the episodes have track numbers set to `yes` which will overwrite the episodes track number with an artificial track number that starts at 1 with the first episode poca downloads (so if you start subscribing at episode 247, this will get tracknumber 1 etc.) Set to `if missing` to only insert track numbers when they are absent. This can be a useful setting in `<defaults>`. Set to `no` or leave the option out of your subscription to leave the track number as is.
 
 ### metadata
-Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). If you do not wish to touch the id3 headers simply leave out the **metadata** element altogether. 
+With 0.9 tagging now works for vorbis comments (ogg, opus, flac amongst others) as well as id3 tags.
+
+Each element under **metadata** is a field in the id3/vorbis comment header that should be overwritten or added (if there is no such field in the original metadata). If you do not wish to touch the vorbis comment/id3 headers simply leave out the **metadata** element altogether. 
+
  * Example: The 'Savage Love' podcast has the publisher 'The Stranger' as the value of the 'artist' field. I prefer to have the name of the host as the 'artist'. This can be done by creating an `<artist>Dan Savage</artist>` element.
  * Example: If your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion by inserting a `<genre>podcast</genre>` element. 
-A list of all the field names that poca recognises can be found on the [ID3 frames](https://github.com/brokkr/poca/wiki/ID3-frames) page.
+
+A list of all the field names that poca recognises for id3 headers can be printed by running `poca-subscribe list-tags`. They are generally the obvious ones, `title` for track title, `artist` for artist, etc. Vorbis comment tags are not restricted in what keys can be used but this [Xiph.org list](https://xiph.org/vorbis/doc/v-comment.html) can be used as a reference for tag names convention.
 
 ### Attributes
 Each subscription tag can have two optional attributes:
