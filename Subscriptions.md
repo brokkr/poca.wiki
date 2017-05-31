@@ -6,6 +6,7 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
     <url>...</url>
     <max_number>...</max_number>
     <from_the_top>...</from_the_top>
+    <track_numbering>...</track_numbering>
     <metadata>
         <headerfield1>...</headerfield1>
         <headerfield2>...</headerfield2>
@@ -36,6 +37,9 @@ The maximum number of episodes (integer) for the subscription to have at any one
 
 ### from_the_top
 This is an alternative to default mode. The latter prioritises later episodes over newer: If `max_number` is 4, poca will download the latest 4 episodes. If from_the_top is set to 'yes', poca will instead start at the beginning, downloading the oldest 4 episodes. To move forward in the feed, you simply delete old files (episodes 1 and 2). Poca will detect this and fill up the `max_number` quota with newer files (episodes 5 and 6). This is useful for audiobook-style podcasts like _Serial_ or working your way through old episodes of a newly discovered podcast. 
+
+### track_numbering
+Track numbers in podcasts are hit or miss. Some include them, some don't. Most players will then simply play the files in the order of filenames. If you want to ensure that the episodes have track numbers set to `yes` which will overwrite the episodes track number with an artificial track number that starts at 1 with the first episode poca downloads (so if you start subscribing at episode 247, this will get tracknumber 1 etc.) Set to `if missing` to only insert track numbers when they are absent. This can be a useful setting in `<defaults>`. Set to `no` or leave the option out of your subscription to leave the track number as is.
 
 ### metadata
 Each element under **metadata** is a field in the id3 header that should be overwritten or added (if there is no such field in the original id3 header). If you do not wish to touch the id3 headers simply leave out the **metadata** element altogether. 
