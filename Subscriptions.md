@@ -23,6 +23,9 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
 ```
 
 ## Required elements
+
+`subscription` entries without the required elements are silently skipped during updates.
+
 ### title
 Title of show/subscription. Used only to name the subscription subdirectory under the **base_dir**, not to insert into ID3 headers. 
 
