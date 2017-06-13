@@ -78,10 +78,10 @@ The same as above, only for the title in the RSS feed (not in the music file's m
 The hour (24h-format) at which the entry was published. This is useful for podcasts that put out more episodes a day than you need, e.g. news broadcasts. Example:
 
 `<hour>21</hour>` only gives you the evening edition of BBC's Newshour.
-#### weekday
+#### weekdays
 Excludes all episodes not published on the specified weekdays. Each weekday to be included is written as a single digit where Monday is 0, Tuesday is 1, etc, up to 6 for Sunday. Example
 
-`<weekday>024</weekday>` to get Monday, Wednesday, and Friday episodes.
+`<weekdays>024</weekdays>` to get Monday, Wednesday, and Friday episodes.
 #### after_date
 Only includes episodes published on or at a later time than the specified date. Format is YYYY-MM-DD. This is useful is you don't want to restrict the `max_number` of the subscription but still avoid downloading the entire back catalogue. Example:
 
