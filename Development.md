@@ -61,3 +61,4 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * Add helpful instructions on poca-subscribe search
 * Break poca-subscribe search 
 * Filenames?
+* (also test if Material VB Player respects track numbers)
