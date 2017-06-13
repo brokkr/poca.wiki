@@ -2,7 +2,7 @@
  * ~~'Artificial' track numbers~~ ([issue #43](https://github.com/brokkr/poca/issues/43))
  * ~~Support for tagging with other formats than mp3: Ogg, opus, mp4, flac, ...~~ ([issue #18](https://github.com/brokkr/poca/issues/18))
  * ~~Reintroduced support for id3v2.3~~
- * 'Preview' feed in poca-subscribe's add command
+ * ~~'Preview' feed in poca-subscribe's add command~~
 
 ## Old releases
 ### Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
@@ -53,6 +53,11 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Expand poca-subscribe list with state, maxnumber, from-the-top~~
 * ~~Break poca-subscribe~~
 * ~~Break config parsing~~
-* Check feed failure logging ([issue #48](https://github.com/brokkr/poca/issues/48))
-* Check if email logging still works
-* Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49)) 
+* ~~Check feed failure logging ([issue #48](https://github.com/brokkr/poca/issues/48))~~
+* ~~Check if email logging still works~~
+* ~~Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49))~~
+* Check if bad id3 tags are truly skipped
+* Add poca-search id/secret to default config tree and xmlconf
+* Add helpful instructions on poca-subscribe search
+* Break poca-subscribe search 
+* Filenames?
