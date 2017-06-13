@@ -56,7 +56,7 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Check feed failure logging ([issue #48](https://github.com/brokkr/poca/issues/48))~~
 * ~~Check if email logging still works~~
 * ~~Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49))~~
-* Check if bad id3 tags are truly skipped
+* ~~Check if bad id3 tags are truly skipped~~
 * Add poca-search id/secret to default config tree and xmlconf
 * Add helpful instructions on poca-subscribe search
 * Break poca-subscribe search 
