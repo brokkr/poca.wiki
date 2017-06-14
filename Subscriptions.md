@@ -52,7 +52,7 @@ Each element under **metadata** is a field in the id3/vorbis comment header that
  * Example: The 'Savage Love' podcast has the publisher 'The Stranger' as the value of the 'artist' field. I prefer to have the name of the host as the 'artist'. This can be done by creating an `<artist>Dan Savage</artist>` element.
  * Example: If your player arranges files by genre, it might be advantageous to have all podcasts genre labelled 'podcasts' in a uniform fashion by inserting a `<genre>podcast</genre>` element. 
 
-A list of all the field names that poca recognises for id3 headers can be printed by running `[poca-subscribe tags](https://github.com/brokkr/poca/wiki/poca-subscribe#tags)`. They are generally the obvious ones, `title` for track title, `artist` for artist, etc. Vorbis comment tags are not restricted in what keys can be used but this [Xiph.org list](https://xiph.org/vorbis/doc/v-comment.html) can be used as a reference for tag names convention.
+A list of all the field names that poca recognises for id3 headers can be printed by running [poca-subscribe tags](https://github.com/brokkr/poca/wiki/poca-subscribe#tags). They are generally the obvious ones, `title` for track title, `artist` for artist, etc. Vorbis comment tags are not restricted in what keys can be used but this [Xiph.org list](https://xiph.org/vorbis/doc/v-comment.html) can be used as a reference for tag names convention.
 
 ### Attributes
 Each subscription tag can have two optional attributes:
