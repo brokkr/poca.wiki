@@ -59,6 +59,7 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Check if bad id3 tags are truly skipped~~
 * ~~Add poca-search id/secret to default config tree and xmlconf~~
 * Add helpful instructions on poca-subscribe search
+* Adding audiosear.ch 'suggestion' to setup.py
 * ~~Break poca-subscribe search~~
 * ~~Filenames~~
 * ~~also test if Material VB Player respects track numbers~~
