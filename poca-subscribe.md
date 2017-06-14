@@ -34,7 +34,7 @@ Get some basic stats on a current subscription. Use -t [title] for matching agai
 `stats` is automatically called when using `add` after entering a url.
 
 ### search
-Search for shows to add to your subscription list. Uses the [Audiosear.ch](https://audiosear.ch) API. Match against  title (-t), keyword (-k) (searches title AND description) and/or network (-n). 'Networks' are a restricted list of publishers. You can see the full list by running `poca-subscribe --list-networks` but major corporations, like NPR and the BBC, are just what you would expect. 
+Search for shows to add to your subscription list. Uses the [Audiosear.ch](https://audiosear.ch) API. Match against  title (-t), keyword (-k) (searches title AND description) and/or network (-n). 'Networks' are a restricted list of publishers. You can see the full list by running `poca-subscribe --list-networks` but major corporations, like NPR and the BBC, are just what you would expect. Works best as a restriction on title/keyword search (e.g. `-t life -n npr`)
 
 In order to make use of it you have to:
 * install audiosearch (`pip3 install audiosearch`) It is not automatically installed with poca as it is not a requirement for the core program. 
