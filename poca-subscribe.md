@@ -22,6 +22,7 @@ commands:
     stats               Get feed stats for current subscriptions
     search              Search for show on audiosear.ch
 ```
+Each command also has it's own set of flags/arguments. Run ```poca-subscribe [command] --help``` to see them. 
 
 ## Commands
 
@@ -63,7 +64,7 @@ Avg. length of episode: 20m                                 M  T  W  T  F  S  S
 Delete a subscription. Goes through all subscriptions and asks you to decide on delete/keep. List can be narrowed using the command-specific `-t/--title TITLE` or `-u/--url URL` parameters.
 
 ### toggle 
-Toggle the state attribute of a subscription between active and inactive. Goes through all subscriptions and asks you to decide on setting as active or inactive. Inactive subscriptions are not updated. Subscriptions with no state attribute are considered active. List can be narrowed using the command-specific `-t/--title TITLE` or `-u/--url URL` parameters.
+Toggle the [state](https://github.com/brokkr/poca/wiki/Subscriptions#state) attribute of a subscription between active and inactive. Goes through all subscriptions and asks you to decide on setting as active or inactive. Inactive subscriptions are not updated. Subscriptions with no state attribute are considered active. List can be narrowed using the command-specific `-t/--title TITLE` or `-u/--url URL` parameters.
 
 ### list
 Prints out a list of subscriptions. List is sorted by category attribute if any are present.
@@ -83,4 +84,4 @@ Do:
     <album>Call of the Wild<album>
 </metadata>
 ```
-Ogg, flac et al. use VorbisComment that have no restrictions on tag names.
+Ogg, FLAC et al. use VorbisComment with no restrictions on tag names (though there are conventions).
