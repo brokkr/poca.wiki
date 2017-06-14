@@ -2,7 +2,7 @@
 ```
 usage: poca [-h] [-q] [-l] [-e] [-c CONFIG]
 
-Poca 0.8 : A cron-friendly command line podcast aggregator
+Poca 0.9 : A cron-friendly command line podcast aggregator
 
 optional arguments:
   -h, --help            show this help message and exit
