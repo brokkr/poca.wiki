@@ -3,10 +3,11 @@ The `<settings>` element contains the following required settings:
  * `basedir`
 
 and the following optional settings:
- * `useragent`
- * `id3encoding` (deprecated in 0.9)
  * `id3v2version`
  * `id3removev1`
+ * `id3encoding` (deprecated in 0.9)
+ * `useragent`
+ * `audiosearch`
  * `email`
 
 ## Required settings
@@ -37,6 +38,9 @@ This allows you to remove id3v1 headers (if any exist) from the files. It has th
 
 ### useragent
 This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
+
+### audiosearch
+Application oauth id and secret required for using the Audiosear.ch API with `poca-subscribe search`. For more on the functionality see the wiki on poca-subscribe search. To register your application and get your own id/secret, please go to [https://www.audiosear.ch/oauth/applications](https://www.audiosear.ch/oauth/applications).
 
 ### email
 [ _added in version 0.7_ ]
