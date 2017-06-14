@@ -24,19 +24,19 @@ The directory that will contain the audio files. Under this directory poca will 
 ```
 
 ## Optional settings
-### useragent
-This is a fallback option. Some webmasters block download requests from certain user agents in an attempt to prevent ['scraping'](https://en.wikipedia.org/wiki/Web_scraping). This is a rather futile endeavour in any situation as it is easy if cumbersome to spoof another user agent, e.g. a browser, and a downright pointless one in a podcast situation. It's mostly unnecessary but some smaller sites may require such techniques. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). This option allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing at all. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
-
-Poca allows for modifying the id3 headers of the downloaded files by setting override values on a subscription basis. Within the 'settings' context two metadata options allow you to choose what format poca should use when writing id3 headers.  Only saving as id3 v2.4 is supported from poca 0.5 and onwards.
-
-### id3encoding
-`id3encoding` didn't really do what it said on the tin because each frame in an id3 header is separately encoded and the encoding would only apply to new or overwritten frames. As the real distinction is between players that prefer v2.3 (using a mixture of latin1 and utf16 frames) and v2.4 (using a mixture of latin1 and utf8 frames), the setting has been depecated since 0.9
+Poca allows for modifying the metadata of the downloaded files by setting [override values](https://github.com/brokkr/poca/wiki/Subscriptions#metadata). Within the 'settings' context two options allow you to choose what format poca should use when writing id3 headers. There are no settings needed for writing vorbis comments in ogg, flac, etc.
 
 ### id3v2version
-`id3v2version` accepts `3` or `4` as settings, representing id3v2.3 and id3v2.4 respectively.Historically, Windows and some hardware players have preferred v2.3. Default is `4`.
+`id3v2version` accepts `3` or `4` as settings, representing id3v2.3 and id3v2.4 respectively.Historically, Windows and some hardware players have preferred v2.3 as they cannot read the UTF-8 characters used in v2.4. Default is `4`.
 
 ### id3removev1
-This allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings include id3 overrides.
+This allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings (or defaults) include id3 overrides.
+
+### ~~id3encoding~~ (deprecated in 0.9)
+`id3encoding` didn't really do what it said on the tin because each frame (artist, album, title, etc.) in an id3 header is separately encoded and the encoding would only apply to new or overwritten frames. As the real distinction is between players that prefer v2.3 (using a mixture of latin1 and utf16 frames) and v2.4 (using a mixture of latin1 and utf8 frames), the setting has been depecated since 0.9
+
+### useragent
+This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
 
 ### email
 [ _added in version 0.7_ ]
