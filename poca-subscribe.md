@@ -84,4 +84,4 @@ Do:
     <album>Call of the Wild<album>
 </metadata>
 ```
-Ogg, FLAC et al. use VorbisComment with no restrictions on tag names (though there are conventions).
+Ogg, FLAC et al. use VorbisComment with no restrictions on tag names (though there are [conventions]((https://xiph.org/vorbis/doc/v-comment.html))).
