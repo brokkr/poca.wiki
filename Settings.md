@@ -41,7 +41,7 @@ This allows you to remove id3v1 headers (if any exist) from the files. It has th
 This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
 
 ### audiosearch
-Application oauth id and secret required for using the Audiosear.ch API with `poca-subscribe search`. For more on the functionality see the wiki on poca-subscribe search. To register your application and get your own id/secret, please go to [https://www.audiosear.ch/oauth/applications](https://www.audiosear.ch/oauth/applications).
+Application oauth id and secret required for using the Audiosear.ch API with `poca-subscribe search`. For more on the functionality see the wiki on [poca-subscribe search](https://github.com/brokkr/poca/wiki/poca-subscribe#search). To register your application and get your own id/secret, please go to [https://www.audiosear.ch/oauth/applications](https://www.audiosear.ch/oauth/applications).
 
 Example:
 ```
@@ -49,6 +49,7 @@ Example:
     <id>t7h9as6fnojimcyr53eqcrykpcrnbjb77en70sqtsqbamelh54q6enkil1u8edvb</id>
     <secret>6uh70n1noucy201qaddgwhmwnhmc9cuilgcix9n4wg7pk3smmqjdcmrjuhbhfbvs</secret>
 </audiosearch>
+```
 ### email
 [ _added in version 0.7_ ]
 In order to properly enable email logging (`poca -e`) you will need a working email setup in your settings section. To keep things simple the email tag and its sub-tags will not appear in a standard auto-generated `poca.xml` file. You will need to add them manually.
