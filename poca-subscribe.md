@@ -38,7 +38,7 @@ In order to make use of it you have to:
 Once you have found and selected what you were looking for, you can add the show to your subscriptions similar to manually adding it (except we know the url).
 
 ### stats
-Get some basic stats on a current subscription. Use -t [title] for matching against the subscription title, -u [url] for matching against the url (e.g. check all subs from the BBC). It no matching is done, it will loop through all current subs. Allows you to see 
+Get some basic stats on a current subscription. Use -t [title] for matching against the subscription title, -u [url] for matching against the url (e.g. check all subs from the BBC). If no matching is done it will loop through all current subs. Prints:
 * publishing frequency over the past five weeks (how many episodes and on what weekdays they publish)
 * latest episode title and date
 * average size (Mb) and length (hours:minutes) of an episode
