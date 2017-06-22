@@ -78,3 +78,5 @@ To consider:
  * If we need it, can we 'reuse' summary output as multi-output?
  * Do we let SubUpgrade make all the calls to output or do we need to put it in an output queue and let poca handle it
 
+I think the most useful thing would be to only print plans and not actual file operations. Plans has the advantage that it's output is easily parsed even when the lines are scrolling furiously. Ideally we only output them once (if) the file operations complete succesfully.
+
