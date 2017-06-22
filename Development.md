@@ -63,3 +63,18 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Break poca-subscribe search~~
 * ~~Filenames~~
 * ~~also test if Material VB Player respects track numbers~~
+* Default should be single-threaded downloads. User can call for multiple concurrent threads by using the -t [threads] flag.
+
+### Multithreading specifics
+Currently it seems that both subupdates and subupgrades work. The latter wait (while) until there is something in the queue and then start up up to four download threads.
+However:
+ * Subupdate threads do not output anythin, neither does poca. The latter hands the queue over to subupgrade. I'ts up to subupgrade to get the member from the queue and detect aything amiss with the one it gets. the thread immediately outputs either errors or plans.
+* Any individual entry errors are detected and output during the instantiation of SubUpgrade
+* Summary output is made at the end of SubUpgrade
+
+To consider:
+ * Do we need separate kinds of output between multithreaded downloads and singlethreaded?
+ * Can we make a clean separation?
+ * If we need it, can we 'reuse' summary output as multi-output?
+ * Do we let SubUpgrade make all the calls to output or do we need to put it in an output queue and let poca handle it
+
