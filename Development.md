@@ -63,7 +63,13 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Break poca-subscribe search~~
 * ~~Filenames~~
 * ~~also test if Material VB Player respects track numbers~~
-* Default should be single-threaded downloads. User can call for multiple concurrent threads by using the -t [threads] flag.
+* ~~Default should be single-threaded downloads. User can call for multiple concurrent threads by using the -t [threads] flag.~~
+* What to do with single entry errors
+* Are we catching mid-download failures?
+* Keyboard interrupt?
+* Email handler
+* is single/multi-threaded processing working properly with output, logs, files, db, etc.?
+
 
 ### Multithreading specifics
 Currently it seems that both subupdates and subupgrades work. The latter wait (while) until there is something in the queue and then start up up to four download threads.
