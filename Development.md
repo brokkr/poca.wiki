@@ -64,25 +64,27 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * ~~Filenames~~
 * ~~also test if Material VB Player respects track numbers~~
 * ~~Default should be single-threaded downloads. User can call for multiple concurrent threads by using the -t [threads] flag.~~
-* What to do with single entry errors
-* Are we catching mid-download failures?
-* Keyboard interrupt?
-* Email handler
-* is single/multi-threaded processing working properly with output, logs, files, db, etc.?
-
 
 ### Multithreading specifics
-Currently it seems that both subupdates and subupgrades work. The latter wait (while) until there is something in the queue and then start up up to four download threads.
-However:
- * Subupdate threads do not output anythin, neither does poca. The latter hands the queue over to subupgrade. I'ts up to subupgrade to get the member from the queue and detect aything amiss with the one it gets. the thread immediately outputs either errors or plans.
-* Any individual entry errors are detected and output during the instantiation of SubUpgrade
-* Summary output is made at the end of SubUpgrade
+* ~~What to do with single entry errors~~
 
-To consider:
- * Do we need separate kinds of output between multithreaded downloads and singlethreaded?
- * Can we make a clean separation?
- * If we need it, can we 'reuse' summary output as multi-output?
- * Do we let SubUpgrade make all the calls to output or do we need to put it in an output queue and let poca handle it
+#### Are we catching mid-download failures? 
+Some yes but they seem to be the ones of new downloads starting up rather than the ones currently processing. This is identified by the accompanying custom error msg. What happens to the ones mid-download? Do they just time out... silently? test in ipython.
 
-I think the most useful thing would be to only print plans and not actual file operations. Plans has the advantage that it's output is easily parsed even when the lines are scrolling furiously. Ideally we only output them once (if) the file operations complete succesfully.
+#### Keyboard interrupt?
+What actually happens to threads when we hit Ctrl-C?
+
+#### Is single/multi-threaded processing working properly with output, logs, files, db, etc.?
+
+### Output
+#### Is the email/file logger still working correctly?
+I just kinda dumped it back in there. testing required.
+
+#### Does single-threaded work as assumed? Does it output correctly with verbose?
+?
+
+#### Needed: Harmonizing the way we hand information to output functions and the way it is processed.
+
+
+
 
