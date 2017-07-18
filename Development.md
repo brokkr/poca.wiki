@@ -5,6 +5,7 @@
  * ~~'Preview' feed in poca-subscribe's add command~~
  * ~Multithreading support with option for concurrent downloads as well as concurrent updates~
  * ~Subscription URLs are automatically updated when feeds move (HTTP status code 301)~
+ * Introducing `requests` for download (new dependency)
 
 ## Old releases
 ### Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
