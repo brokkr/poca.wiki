@@ -3,7 +3,7 @@
  * ~~Support for tagging with other formats than mp3: Ogg, opus, mp4, flac, ...~~ ([issue #18](https://github.com/brokkr/poca/issues/18))
  * ~~Reintroduced support for id3v2.3~~
  * ~~'Preview' feed in poca-subscribe's add command~~
- * Multithreading support
+ * ~Multithreading support with option for concurrent downloads as well as concurrent updates~
 
 ## Old releases
 ### Version [0.8](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
