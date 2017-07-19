@@ -57,34 +57,7 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 ## Site specific issues
 * Nothing at the moment :-)
 
-## To Do
-* ~~Test config-parsing and unicode ([issue #56](https://github.com/brokkr/poca/issues/56))~~
-* ~~Expand poca-subscribe list with state, maxnumber, from-the-top~~
-* ~~Break poca-subscribe~~
-* ~~Break config parsing~~
-* ~~Check feed failure logging ([issue #48](https://github.com/brokkr/poca/issues/48))~~
-* ~~Check if email logging still works~~
-* ~~Backup current config and test upgrade path a couple of times ([issue #49](https://github.com/brokkr/poca/issues/49))~~
-* ~~Check if bad id3 tags are truly skipped~~
-* ~~Add poca-search id/secret to default config tree and xmlconf~~
-* ~~Add helpful instructions on poca-subscribe search~~
-* ~~Break poca-subscribe search~~
-* ~~Filenames~~
-* ~~also test if Material VB Player respects track numbers~~
-* ~~Default should be single-threaded downloads. User can call for multiple concurrent threads by using the -t [threads] flag.~~
-
-### Multithreading specifics
-* ~~What to do with single entry errors~~
-
-#### Are we catching mid-download failures? 
-Some yes but they seem to be the ones of new downloads starting up rather than the ones currently processing. This is identified by the accompanying custom error msg. What happens to the ones mid-download? Do they just time out... silently? test in ipython.
-
-#### Keyboard interrupt?
-What actually happens to threads when we hit Ctrl-C?
-
-#### Is single/multi-threaded processing working properly with output, logs, files, db, etc.?
-
-### Output
+## Output
 #### Is the email/file logger still working correctly?
 I just kinda dumped it back in there. testing required.
 
