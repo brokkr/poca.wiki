@@ -20,3 +20,17 @@ This is an attempt to list all the error tests we run throughout the course of t
 * All feed.status errors (4xx, 5xx) will result in returning and eventually getting subdata discarded.
 * feed is largely insured against fatal error due to extensive use of getattr
 
+### Subupgrade
+#### Fatal
+* remove/files.delete_file: If we're unable to remove the file from the disk, we cannot honour the promise we give the user about maintaining order. We don't want to only download and not clean up. Fatal.
+* acquire (if ourcome.success is None): None from acquire (really, files.download_file) means that keyboard interrupt was intercepted. This should obviously abort as fast as possible.
+
+#### Non-fatal jar
+* jar.save (after removing unwanted): At this point we have already removed the file and cannot bring it back. Thus deeming a failure to save to db fatal does not help much. It will not bring the db and the disk into concordance. Worst case scenario: On the next run the file is 'discovered' to have been userdeleted and an attempt to save this to db is made.
+* jar.save (after add to jar): Pretty much same as above. We can bring about agreement but only by removing the file we just downloaded. This seems like a dumb solution. We notify user and hope they can fix. Worsdt case scenario: We redownload the same file(s) again and again, overwriting old copies.
+* jar.save (new etag/modified/sub): Saving these is only a QoL feature so a failure here is by no means fatal. Worst-case scenario: We run a needless parse on next run. 
+* Neither of the above three cases are likely. If there are issues with saving to jar, we would in all likelihood have detected it during the subupdate check_jar method - which would have aborted the subdata. AFAICT this would require user intervention (removing permissions, chaing ownership) AFTER check_jar has run. This is a small window to do something really strange.
+
+#### Non-fatal other
+* acquire: A download failure on a single file will not result in a fatal error. The reasoning is that we can easily handle downloading around a single bad entry and satisfy user demand for media. Should the file in question come online later, worst case scenario is we will discard an 'unused' file a little too early.
+* files.download_img_file: A failure to download the cover image file is not a fatal error. 
