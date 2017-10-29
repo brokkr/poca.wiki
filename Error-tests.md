@@ -54,4 +54,4 @@ This is an attempt to list all the error tests we run throughout the course of t
   * Persistent database saving failures after a supposed inability to save :
     * Any files in the db will eventually be removed but we will be unable to note their removal. Thus they will be seen as user deleted. We will be unable to note this either so the user deletion notice will come up time and again.
     * We will be unable to note any new downloaded files so they will reside on the disk without us knowing about them. The result will be a) a pileup and b) repeated downloading and overwriting as the same file is downloaded at each run until it is no longer in the current batch.
-  * None of this is likely to happen as reading from and saving to jar is tested for at the subupdate stage
+    * None of this is likely to happen as reading from and saving to jar is tested for at the subupdate stage
