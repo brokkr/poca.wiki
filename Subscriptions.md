@@ -85,6 +85,20 @@ Renaming is done by slotting in the new name components as XML elements in the f
 
 Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute.
 
+#### Example
+```
+<rename divider="_" space="_">
+    <date/>
+    <org_name/>
+</rename>
+```
+
+The above configuration as applied to the Python Bytes feed result in files named like this:
+```
+2017-10-25_your-technical-skills-are-obsolete-now-what.mp3 
+2017-11-02_bundling-shipping-and-protecting-python-applications.mp3
+```
+
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
 #### filename
