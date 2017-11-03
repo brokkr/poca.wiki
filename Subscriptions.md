@@ -39,6 +39,8 @@ Title of show/subscription. Used only to name the subscription subdirectory unde
 ### url
 The address of the RSS feed of the podcast. 
 
+That's all. If the number of optional settings are a bit overwhelming, you can simply leave it at that. `max_number` would probably be the only truly important non-required setting (see just below).
+
 ## Optional elements
 Note that all optional elements in a subscription can also be added to the `<defaults>` section to be aplied globally.
 
