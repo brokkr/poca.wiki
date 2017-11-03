@@ -80,10 +80,10 @@ Renaming is done by slotting in the new name components as XML elements in the f
 * `title`: The title of the subscription as indicated by the user
 * `episode_title`: The title of the episode as indicated by the publisher in the feed
 * `date`: The date at which the episode was published (aka pubdate). The date is rendered in the format YYYY-MM-DD.
-* `uid`: The episode's unique identifier. This can be a number ('7932'), a random string ('d39gs9db3f6ihhbzx5') or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
+* `uid`: The episode's unique identifier. This can be a number (`7932`), a random string (`d39gs9db3f6ihhbzx5`) or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
 * `org_name`: The original filename for the episode. In case you just want to preface it with a date or uid.
 
-Any non-available compoentns (e.g. a feed does not have uids for entries) will be replaced with 'not available' or similar. By default the components are divided by underscores when assembling the full file name. Another can be set by giving the rename element a `divider` attribute and giving it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space`attribute. Spaces will be replaced with the value of the attribute.
+Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute.
 
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
