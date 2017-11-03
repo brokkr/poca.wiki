@@ -85,6 +85,8 @@ Renaming is done by slotting in the new name components as XML elements in the f
 * `uid`: The episode's unique identifier in the feed. This can be a number (`7932`), a random string (`d39gs9db3f6ihhbzx5`) or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
 * `org_name`: The original filename for the episode. In case you just want to preface it with a date or uid.
 
+Each component can be used as many times as desired or not at all. The components can come in any order desired.
+
 Please note, that the rename pattern is resolved before the file is downloaded. Therefore there is no option to make use of media metadata (id3/vorbis comments) when renaming.  
 
 Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute.
