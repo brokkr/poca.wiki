@@ -14,6 +14,7 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
     </metadata>
     <rename>
         <title/>
+        <episode_title/>
         <date/>
         <uid/>
         <org_name/>
