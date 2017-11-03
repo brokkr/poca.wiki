@@ -75,15 +75,17 @@ The state attribute has two valid settings: `active` and `inactive`. If a subscr
 `<subscription state="inactive">...</subscription>`
 
 ### rename
-An option to rename the media files downloaded. Not all feeds name their media consistently, helpfully (e.g. all files are named media.mp3) or alphabetically (e.g. just using the episode title rather than conventions like padded-tracknumber_title).
+An option to rename the media files downloaded. Not all feeds name their media consistently, helpfully (e.g. all files are named media.mp3) or alphabetically (e.g. just using the episode title rather than conventions like padded-tracknumber_title). 
 
-Renaming is done by slotting in the new name components as XML elements in the file name order desired. The available components are as follows.
+Renaming is done by slotting in the new name components as XML elements in the file name order desired. The available components from the feed and the user settings are as follows.
 
 * `title`: The title of the subscription as indicated by the user
 * `episode_title`: The title of the episode as indicated by the publisher in the feed
-* `date`: The date at which the episode was published (aka pubdate). The date is rendered in the format YYYY-MM-DD.
-* `uid`: The episode's unique identifier. This can be a number (`7932`), a random string (`d39gs9db3f6ihhbzx5`) or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
+* `date`: The date at which the episode was published to the feed (aka pubdate). The date is rendered in the format YYYY-MM-DD.
+* `uid`: The episode's unique identifier in the feed. This can be a number (`7932`), a random string (`d39gs9db3f6ihhbzx5`) or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
 * `org_name`: The original filename for the episode. In case you just want to preface it with a date or uid.
+
+Please note, that the rename pattern is resolved before the file is downloaded. Therefore there is no option to make use of media metadata (id3/vorbis comments) when renaming.  
 
 Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute.
 
