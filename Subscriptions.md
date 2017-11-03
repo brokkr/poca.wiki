@@ -12,6 +12,12 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
         <headerfield2>...</headerfield2>
         <headerfield3>...</headerfield3>
     </metadata>
+    <rename>
+        <title/>
+        <date/>
+        <uid/>
+        <org_name/>
+    </rename>
     <filters>
         <filename>...</filename>
         <title>...</title>
@@ -64,6 +70,19 @@ Setting a category will sort the outputted list of poca-subscribe's `list` comma
 The state attribute has two valid settings: `active` and `inactive`. If a subscription does not have the attribute it is counted as being active. Active subscriptions are updated as normal. Inactive subscriptions are passed over when poca is run. Additionally, setting a subscription's state to inactive using poca-subscribe's `toggle` command will delete old audio files. Example:
 
 `<subscription state="inactive">...</subscription>`
+
+### rename
+An option to rename the media files downloaded. Not all feeds name their media consistently, helpfully (e.g. all files are named media.mp3) or alphabetically (e.g. just using the episode title rather than something like 012_title). 
+
+Renaming is done by slotting in the new name components as XML elements in the file name order desired. The available components are as follows.
+
+* title: The title of the subscription as indicated by the user
+* date: The date at which the episode was published (aka pubdate). The date is rendered in the format YYYY-MM-DD.
+* uid: The episode's unique identifier. This can be a number ('7932'), a random string ('d39gs9db3f6ihhbzx5') or the url for the episode. All non-alphanumerical characters are discarded for naming purposes.
+* org_name: The original filename for the episode. In case you just want to preface it with a date or uid.
+
+The divider by default is an underscore. Another can be set by giving the rename element a divider attribute and giving it the desired divider value.
+
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
 #### filename
