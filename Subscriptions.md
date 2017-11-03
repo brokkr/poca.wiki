@@ -12,7 +12,7 @@ Each `<subscription>` is created as an element under the `<subscriptions>` eleme
         <headerfield2>...</headerfield2>
         <headerfield3>...</headerfield3>
     </metadata>
-    <rename>
+    <rename divider="..." space="...">
         <title/>
         <episode_title/>
         <date/>
