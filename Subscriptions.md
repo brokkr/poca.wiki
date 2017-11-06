@@ -87,9 +87,9 @@ Renaming is done by slotting in the new name components as XML elements in the f
 
 Each component can be used as many times as desired or not at all. The components can come in any order desired.
 
-Please note, that the rename pattern is resolved before the file is downloaded. Therefore there is no option to make use of media metadata (id3/vorbis comments) when renaming.  
+Please note, that the rename pattern is resolved before the file is downloaded. Therefore there is no option to make use of media metadata (id3/vorbis comments) when renaming.  Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. 
 
-Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute.
+By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute. Do note that the resulting filenames are sanitized, so any backslah, forward slash, quote (single or double), colon, comma, dot and semi-colon will be removed before writing out the file name.
 
 #### Example
 ```
