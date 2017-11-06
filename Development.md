@@ -55,7 +55,7 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * Should we insert a routine that purges deleted entries no longer in the feed?
 
 ## Not This Time Round
-Some things should be (out to be) done differently but will not be changed partly because I'm lazy, partly because of IIABDFI. Next project will be different.
+Some things should be (ought to be) done differently but will not be changed partly because I'm lazy, partly because of IIABDFI. Next project will be different.
 * Sqlite, not pickle. We should not use pickle because it's unsafe and yadi yadi yadi. Next project we will use a real db, not a fake one.
 * JSON, not XML. Well, maybe. Depends on requirements. But JSON is probably the future. Well, present.
 * Created with Unit tests in mind? All tests are curretly manual. It may or may not be beneficial to write the core program with unit tests in mind so we can be sure we aren't breaking anything.
