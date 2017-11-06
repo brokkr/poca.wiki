@@ -1,7 +1,7 @@
 ## Planned release ([1.0](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0))
- * Filenames
- * Bugfixes
- * Minor quibbles and niggles
+ * Added file renaming options ([#18](https://github.com/brokkr/poca/issues/16))
+ * More consistent output in normal and verbose mode
+ * Bugfixes, quibbles and niggles aplenty
 
 ## Releases
 ### Version [0.9](https://github.com/brokkr/poca/issues?q=is%3Aclosed+is%3Aissue+milestone%3A0.9)
