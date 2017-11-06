@@ -60,6 +60,7 @@ Some things should be (out to be) done differently but will not be changed partl
 * JSON, not XML. Well, maybe. Depends on requirements. But JSON is probably the future. Well, present.
 * Created with Unit tests in mind? All tests are curretly manual. It may or may not be beneficial to write the core program with unit tests in mind so we can be sure we aren't breaking anything.
 * Figure out the correct way to pass on Errors, don't create your own custom solution.
+* Think modules independently of your own use. Can we make APIs that are clean and intuitive? Modules that are potentially useful to others.
 * Conventions, conventions, conventions.
 
 ## Site specific issues
