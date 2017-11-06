@@ -1,6 +1,7 @@
 ## Planned release ([1.0](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0))
  * Added file renaming options ([#18](https://github.com/brokkr/poca/issues/16))
  * More consistent output in normal and verbose mode
+ * audiosearch api removed again due to service closure ([#87](https://github.com/brokkr/poca/issues/87))
  * Bugfixes, quibbles and niggles aplenty
 
 ## Releases
