@@ -89,7 +89,7 @@ Each component can be used as many times as desired or not at all. The component
 
 Please note, that the rename pattern is resolved before the file is downloaded. Therefore there is no option to make use of media metadata (id3/vorbis comments) when renaming.  Any non-available components (e.g. a feed does not have uids for entries) will be replaced with 'missing' or similar. 
 
-By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute. Do note that the resulting filenames are sanitized, so any backslah, forward slash, quote (single or double), colon, comma, dot and semi-colon will be removed before writing out the file name.
+By default the components are divided by underscores when assembling the full file name. Alternatively you can set the `divider` attribute and give it the desired divider value. Spaces in the filename originating from using a title or similar can be replaced by using the `space` attribute. Spaces will be replaced with the value of the attribute. Do note that the resulting filenames are sanitized, so any backslah, forward slash, quote (single or double), colon, comma, dot and semi-colon (`\/'":,.;`) will be removed before writing out the file name 
 
 #### Example
 ```
@@ -108,7 +108,7 @@ The above configuration as applied to the Python Bytes feed result in files name
 ### filters
 The filters element should contains one or more of the following tags that filter the entries in the feed based on various criteria. All filters are positive in the sense that the entry must meet the criterion to be INCLUDED. Each filter can only be used once per subscription.
 #### filename
-The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect. Example: 
+The filename of the entry must match this string in order to be included. Note that the value is interpreted as a regex, so certain characters should be escaped (e.g. a literal point should be written '\\.') Apart from this it is perfectly possible to use simple strings and ignore the regex aspect. The filename matches is the original filename, not those resulting from using `rename` (see above). Example: 
 
 `<filename>\.mp3$</filename>` excludes the videos from Ricky Gervais' podcast.
 #### title
