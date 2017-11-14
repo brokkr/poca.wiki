@@ -28,6 +28,26 @@ Take the same case but now there are two new episodes. However, now the first do
 
 Note that none of this affect the index of the files already in the history file as they are not re-written but simply remain in place.
 
+## Error catching rules
+* ALL errors in config are fatal. We abort the whole operation.
+* ALL errors in subupdate are fatal to the subscription. This includes issues with jars, handling xml, feedparser issues AND http status codes 4xx/5xx. The sub is marked as failed and will be discarded by poca.
+* NO errors in subupgrade are considered fatal to the subscription. This includes
+  * Errors removing files
+  * Errors downloading files
+  * Errors tagging files
+  * Errors saving databases
+* We note ALL failures from subupgrade, either in stream (verbose) or after_stream (normal mode)
+* This means ALL file failure for a subscription will be noted and reported. 
+  * If we cannot save to a subdir and we have 7 new files, we will attempt 7 downloads, fail 7 times and report 7 failures. If we cannot save to the jar, we will attempt to save 8 times (once for each download, once for the sub) and get 8 failure messages.
+* Side effects:
+  * Removal failures mean that we will get more files than allowed for by max_no. Over time this can build up if no files can be deleted as we will keep intending to remove AND download new files all the while failing to remove but  succeding at downloading.
+  * Persistent download failures will lead to the other extreme where we remove all old files to make room for new ones but never get any.
+  * Persistent tagging failures are more benign in that it will simply lead to no changes to the files. The user will know this and hopefully be able to fix it.
+  * Persistent database saving failures after a supposed inability to save :
+    * Any files in the db will eventually be removed but we will be unable to note their removal. Thus they will be seen as user deleted. We will be unable to note this either so the user deletion notice will come up time and again.
+    * We will be unable to note any new downloaded files so they will reside on the disk without us knowing about them. The result will be a) a pileup and b) repeated downloading and overwriting as the same file is downloaded at each run until it is no longer in the current batch.
+    * None of this is likely to happen as reading from and saving to jar is tested for at the subupdate stage
+
 ## Not This Time Round
 Some things should be (ought to be) done differently but will not be changed partly because I'm lazy, partly because of IIABDFI. Next project will be different.
 * Sqlite, not pickle. We should not use pickle because it's unsafe and yadi yadi yadi. Next project we will use a real db, not a fake one.
@@ -45,3 +65,4 @@ See Issues with the enhancement tag for list of _planned_ features in future rel
 * Option to download via TOR/proxy? (http://stackoverflow.com/a/2015649)
 * Can max_mb be reimplemented? Using reduce?
 * Should we insert a routine that purges deleted entries no longer in the feed?
+
