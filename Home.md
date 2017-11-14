@@ -9,4 +9,8 @@ The poca package consists of three parts:
 
 `poca-subscribe` can help with managing subscriptions - adding, deleting and sorting - without having to edit the configuration file manually. Please see [poca-subscribe](https://github.com/brokkr/poca/wiki/poca-subscribe) for details.
 
-To see features under development or consideration, please see the [Development](https://github.com/brokkr/poca/wiki/Development) page or more specifically (and up-to-date) the milestone pages for the future [0.9](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.9) release.
+To see features under development or consideration, please see the [Development](https://github.com/brokkr/poca/wiki/Development) page or more specifically (and up-to-date) the milestone pages for the future [1.0](https://github.com/brokkr/poca/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0) release.
+
+## Cleanup
+* [__To be deleted__](https://github.com/brokkr/poca/wiki/__To-be-deleted__)
+* [__Developer-notes__](https://github.com/brokkr/poca/wiki/__Developer-notes__)
