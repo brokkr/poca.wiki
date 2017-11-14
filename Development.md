@@ -67,15 +67,4 @@ Some things should be (ought to be) done differently but will not be changed par
 ## Site specific issues
 * Nothing at the moment :-)
 
-## Output
-#### Is the email/file logger still working correctly?
-I just kinda dumped it back in there. testing required.
-
-#### Does single-threaded work as assumed? Does it output correctly with verbose?
-?
-
-#### Needed: Harmonizing the way we hand information to output functions and the way it is processed.
-
-
-
 
