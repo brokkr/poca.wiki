@@ -46,25 +46,3 @@
 ### Release 0.4
  * Reduced functionality port to Python3
 
-## Far out ideas
-See Issues with the enhancement tag for list of _planned_ features in future releases (whether or not they will actually happen is still debatable :-)
-* Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions, filling in the blanks with defaults.
-* Making it work with other kinds of media, e.g. images from unsplash for wallpaper switching. 
-* CLI argument to only update named feed(s)
-* Option to download via TOR/proxy? (http://stackoverflow.com/a/2015649)
-* Can max_mb be reimplemented? Using reduce?
-* Should we insert a routine that purges deleted entries no longer in the feed?
-
-## Not This Time Round
-Some things should be (ought to be) done differently but will not be changed partly because I'm lazy, partly because of IIABDFI. Next project will be different.
-* Sqlite, not pickle. We should not use pickle because it's unsafe and yadi yadi yadi. Next project we will use a real db, not a fake one.
-* JSON, not XML. Well, maybe. Depends on requirements. But JSON is probably the future. Well, present.
-* Created with Unit tests in mind? All tests are curretly manual. It may or may not be beneficial to write the core program with unit tests in mind so we can be sure we aren't breaking anything.
-* Figure out the correct way to pass on Errors, don't create your own custom solution.
-* Think modules independently of your own use. Can we make APIs that are clean and intuitive? Modules that are potentially useful to others.
-* Conventions, conventions, conventions.
-
-## Site specific issues
-* Nothing at the moment :-)
-
-
