@@ -38,9 +38,11 @@ This allows you to remove id3v1 headers (if any exist) from the files. It has th
 
 ## Optional settings (other)
 ### useragent
-This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's urllib). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
+This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's _request_ library). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
 
-### audiosearch
+### ~~audiosearch~~ (deprecated in 1.0)
+As of November 28 2017 audiosear.ch will cease operations. Therefore the `poca-subscribe search` functionality has been removed from the 1.0 release.
+
 Application oauth id and secret required for using the Audiosear.ch API with `poca-subscribe search`. For more on the functionality see the wiki on [poca-subscribe search](https://github.com/brokkr/poca/wiki/poca-subscribe#search). To register your application and get your own id/secret, please go to [https://www.audiosear.ch/oauth/applications](https://www.audiosear.ch/oauth/applications).
 
 Example:
@@ -51,7 +53,6 @@ Example:
 </audiosearch>
 ```
 ### email
-[ _added in version 0.7_ ]
 In order to properly enable email logging (`poca -e`) you will need a working email setup in your settings section. To keep things simple the email tag and its sub-tags will not appear in a standard auto-generated `poca.xml` file. You will need to add them manually.
 
 Email logging works similar to file logging in that poca summarizes changes to a subscription rather than listing each new/deleted episode individually. At the end of a run Poca will send off one email (if there have been sufficient changes) or none if not much has changed. See `threshold` below for details.
