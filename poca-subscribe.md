@@ -28,6 +28,8 @@ Each command also has it's own set of flags/arguments. Run ```poca-subscribe [co
 ### add
 Add a subscription. `add` starts up a step-by-step setup assistant that allows you to enter a title, url, max_number setting etc. Once completed, the resulting subscription is added to your poca.xml. Does not at the moment allow for metadata and filters settings to be added.
 
+This is an easy-to-use way to quickly add some subscriptions if you're entirely comfortable editing xml.
+
 ### stats
 Get some basic stats on a current subscription. Use -t [title] for matching against the subscription title, -u [url] for matching against the url (e.g. check all subs from the BBC). If no matching is done it will loop through all current subs. Prints:
 * publishing frequency over the past five weeks (how many episodes and on what weekdays they publish)
