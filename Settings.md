@@ -5,9 +5,8 @@ The `<settings>` element contains the following required settings:
 and the following optional settings:
  * `id3v2version`
  * `id3removev1`
- * `id3encoding` (deprecated in 0.9)
  * `useragent`
- * `audiosearch`
+ * `audiosearch` (deprecated in 1.0)
  * `email`
 
 ## Required settings
@@ -32,9 +31,6 @@ Poca allows for modifying the metadata of the downloaded files by setting [overr
 
 ### id3removev1
 This allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings (or defaults) include id3 overrides.
-
-### ~~id3encoding~~ (deprecated in 0.9)
-`id3encoding` didn't really do what it said on the tin because each frame (artist, album, title, etc.) in an id3 header is separately encoded and the encoding would only apply to new or overwritten frames. As the real distinction is between players that prefer v2.3 (using a mixture of latin1 and utf16 frames) and v2.4 (using a mixture of latin1 and utf8 frames), the setting has been depecated since 0.9
 
 ## Optional settings (other)
 ### useragent
