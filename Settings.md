@@ -5,8 +5,9 @@ The `<settings>` element contains the following required settings:
 and the following optional settings:
  * `id3v2version`
  * `id3removev1`
+ * ~~`id3encoding`~~ (deprecated in 0.9)
  * `useragent`
- * `audiosearch` (deprecated in 1.0)
+ * ~~`audiosearch`~~ (deprecated in 1.0)
  * `email`
 
 ## Required settings
