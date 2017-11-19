@@ -32,6 +32,9 @@ Poca allows for modifying the metadata of the downloaded files by setting [overr
 ### id3removev1
 This allows you to remove id3v1 headers (if any exist) from the files. It has the valid values **yes** and **no**. It will only be applied in any given subscription if the subscription settings (or defaults) include id3 overrides.
 
+### ~~id3encoding~~ (deprecated in 0.9)
+id3encoding didn't really do what it said on the tin because each frame (artist, album, title, etc.) in an id3 header is separately encoded and the encoding would only apply to new or overwritten frames. As the real distinction is between players that prefer v2.3 (using a mixture of latin1 and utf16 frames) and v2.4 (using a mixture of latin1 and utf8 frames), the setting has been depecated since 0.9
+
 ## Optional settings (other)
 ### useragent
 This is a fallback option. Poca will always first attempt download with the 'honest' user agent declaration (Python's _request_ library). Setting `useragent` allows poca to make a second attempt in case of failure due to blocking, only this time with a spoofed user agent. Enter any user agent string you want - you can find some useful ones in [this big list](https://techblog.willshouse.com/2012/01/03/most-common-user-agents/) - or leave it empty/remove it if you don't want poca to use spoofing. We suggest you leave as it is and only return to it if you see lots of messages like this when you run poca: "Download failed. HTTP Error 403: Forbidden".
