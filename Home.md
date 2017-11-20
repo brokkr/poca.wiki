@@ -1,6 +1,6 @@
 ## Project wiki
 
-The poca package consists of three parts:
+Poca consists of three parts:
  * **poca**: an executable that updates podcasts
  * **poca-subscribe**: a tool to help organise and manage subscriptions
  * **poco**: a Python library. Only of interest if you want to poke around in the inner workings.
