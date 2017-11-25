@@ -8,6 +8,7 @@
   "Development Status :: 5 - Production/Stable"
 * remove old betas from pypi
 * remove beta tags from github
+* move/clean out wiki pages
 
 
 ### stuff
