@@ -4,8 +4,7 @@
 
 * 2 readme needs cropping from rst
 
-* 3 index needs (?) links section
-* reqs: unicode-capable terminal recommended
+* 3 index needs (?) links section + reqs: unicode-capable terminal recommended
 
 * 4 ?
 
