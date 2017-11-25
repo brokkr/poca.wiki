@@ -1,3 +1,12 @@
+### Notes
+
+* man for poca-subscribe needs stats added
+* readme needs cropping from rst
+* setup.py, about.py needs version update (and category: beta updated)
+* index needs (?) links section
+
+### stuff
+
 This is an attempt to list all the error tests we run throughout the course of the program. The point is to get some overview and aid in making the error testing ([#83](https://github.com/brokkr/poca/issues/83), [#57](https://github.com/brokkr/poca/issues/57)) and messaging more consistent.
 
 ### Poca
