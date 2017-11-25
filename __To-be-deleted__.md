@@ -1,11 +1,15 @@
 ### Notes
 
-* man for poca-subscribe needs stats added
+* 1 man for poca-subscribe needs stats added
+
+* 2 readme needs cropping from rst
+
+* 3 index needs (?) links section
 * reqs: unicode-capable terminal recommended
-* readme needs cropping from rst
-* index needs (?) links section
-* setup.py, about.py needs version update (and category: beta updated)
+
+* 4 setup.py, about.py needs version update (and category: beta updated)
   "Development Status :: 5 - Production/Stable"
+
 * remove old betas from pypi
 * remove beta tags from github
 * move/clean out wiki pages
