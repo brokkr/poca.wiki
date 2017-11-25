@@ -7,7 +7,9 @@
 * 3 index needs (?) links section
 * reqs: unicode-capable terminal recommended
 
-* 4 setup.py, about.py needs version update (and category: beta updated)
+* 4 ?
+
+* 5 setup.py, about.py needs version update (and category: beta updated)
   "Development Status :: 5 - Production/Stable"
 
 * remove old betas from pypi
