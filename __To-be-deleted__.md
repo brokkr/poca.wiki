@@ -1,6 +1,7 @@
 ### Notes
 
 * man for poca-subscribe needs stats added
+* reqs: unicode-capable terminal recommended
 * readme needs cropping from rst
 * setup.py, about.py needs version update (and category: beta updated)
 * index needs (?) links section
