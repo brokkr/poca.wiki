@@ -5,6 +5,7 @@
 * readme needs cropping from rst
 * index needs (?) links section
 * setup.py, about.py needs version update (and category: beta updated)
+  "Development Status :: 5 - Production/Stable"
 
 
 ### stuff
