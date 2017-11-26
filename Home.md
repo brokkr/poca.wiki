@@ -1,5 +1,9 @@
 ## Project wiki
 
+### Note
+The github wiki is the development stage of the documentation that now in resides in restructedtext format in the `docs` directory which also forms the basis of the readthedocs [poca page](http://poca.readthedocs.io/en/latest/). Please go there for up to date documentation. 
+
+### Old, possibly outdated documentation 
 Poca consists of three parts:
  * **poca**: an executable that downloads podcasts
  * **poca-subscribe**: a tool to help organise and manage subscriptions
