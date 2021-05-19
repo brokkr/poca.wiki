@@ -1,9 +1,9 @@
 # Sanitization
 
 ## Policy summary
-* base_dir: Must be unchanging and legal. Errors are fatal. User is responsible for error. FYS.
-* sub_dir: Must be unchanging and legal. Errors are fatal to subscription. User is responsible for error. FYS.
-* filename/rename: 3 attempts at producing legal filename. Errors are not fatal, just results in new attempt. Poca is responsible for handling errors.
+* base_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal. User is responsible for error. 
+* sub_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal to subscription. User is responsible for error.
+* filename/rename: Based partly on user input and partly on feed. 3 attempts at producing legal filename. Errors are not fatal, just results in new attempt. Poca is responsible for handling errors.
 
 ## User input
 ### poca.xml
@@ -63,6 +63,8 @@ So sub.title.text can be any value that has passed the xml parser smell test. Th
 * empty strings: no, not in valid_subs
 * all whitespace: no, not in valid_subs
 * ascii control characters: no, causes parser errors.
+* forward slashes: "could not create ...." on linux.
+* *:? etc. on NTFS: "could not create ...." Note that `<` can be used with escapes but is an illegal character on NTFS.
 
 We use whatever the user says to use and report failure.
 
