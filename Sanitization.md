@@ -134,11 +134,12 @@ The entryinfo package goes through three stages corresponding to the Feed, Combo
 6) `abs_path` is created as the joining of `sub_dir` and `filename`
 
 ### Redesigned flow
-1) Grouping filename parsing into function: 1) from urlparse, 2) unquoting, 3) splitting base and ext
-2) Grouping stats (length, size) into function
-3) Get user_vars. Uniform UIDs using uuid.uuid4()
-4) New function to generate tuple of four names using a) the original file name and b) a rename section if any exists. The function should generate an ideal filename and then degrade it twice to get options 2 and 3. Option 4 is the uuid. It is to be preferred over falling back on the original filename as that can hypothetically have contained only forbidden characters. Unlikely but... 
-5) In the download function we generate and set abspath dynamically and return entryinfo with the successful value.
+1) ~~Uniform UIDs using uuid.uuid5(url)~~ belongs in 2.0, not point release because of breakage. Note that abandoned branch 'filename_sanitization' contains the attempt to using uuid.
+2) Grouping filename parsing into function: 1) from urlparse, 2) unquoting, 3) splitting base and ext
+3) Grouping stats (length, size) into function
+4) Get user_vars. 
+5) New function to generate tuple of four names using a) the original file name and b) a rename section if any exists. The function should generate an ideal filename and then degrade it twice to get options 2 and 3. ~~Option 4 is the uuid. It is to be preferred over falling back on the original filename as that can hypothetically have contained only forbidden characters. Unlikely but...~~
+6) In the download function we generate and set abspath dynamically and return entryinfo with the successful value.
 
 ## Output
 We are not massively overhauling the output for 1.1 (save it for 2.0 if at all). Is the sys.stdout test sufficient? No, not if we count the WSL failure. Is that a special case that we code for? If so there is a solution here: https://www.scivision.dev/python-detect-wsl/
