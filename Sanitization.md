@@ -81,9 +81,7 @@ Is Python's `re` good with unicode? All of unicode? Can I search/match an emoji?
 
 ```
 In [64]: flower_re = re.compile("🌸.+$")
-
 In [65]: text = "This is a 🌸 cherry blossom"
-
 In [66]: flower_re.findall(text)
 Out[66]: ['🌸 cherry blossom']
 ```
@@ -98,7 +96,21 @@ Do we need to do anything other than test whether it is a valid url?
 * **Policy**: Make it work. Don't hold user responsible for picking legal options that result in weird shit because feeds are unpredictable.
 
 ### Current flow
-...
+The entryinfo package goes through three stages corresponding to the Feed, Combo and Wanted classes.
+
+1) Feed: At this stage it's just the 'raw' dictionary fresh from feedparser. We still don't know if we are going to need it. Maybe we already know it (in jar) or it might get filtered or max_num'ed out. So: No point in doing anything other than counting it.
+2) Combo: At this stage we find out if we've seen the entry before. Those we haven't get validated, i.e. we check if they have an enclosure. Those that don't gets marked as `valid = False`. This results in a list and dictionary of viable contenders for the status of...
+3) Wanted: This is where the wheat gets separated from the chaff. Only once the wanted entries have been found are the relevant entryinfo's expanded. The restrictions are in chronological order:
+   * entries noted as user deleted gets removed from the list
+   * invalid entries (see Combo) gets removed
+   * filters are applied
+   * finally, the remaining are max_num limited
+
+
+
+
+The good thing about this process is that we don't waste time 
+
 
 ### Redesigned flow
 ...
