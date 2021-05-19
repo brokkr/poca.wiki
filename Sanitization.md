@@ -1,3 +1,12 @@
+## Purpose
+This is a review of how information is passed around into, inside of and out of poca and how that can fail due to
+1) not-sanitized user input or feed input or
+2) wrong assumptions about character encodings
+
+By "not-sanitized" I here mean "possibly containing characters that are expressly forbidden in that context". An example would be using question marks in a filename on an NTFS filesystem.
+
+Wrong assumptions about character encodings would typically be assuming the ability to en- or decode UTF-8 when no such ability exists, resulting in UnicodeDecodeErrors or wrong characters displayed. It can also be the inability to actually display unicode characters even if they are accepted and decoded correctly, see WSL.
+
 ## Policy 
 ### Values
 Unicode is a good thing 🇰🇷 🇿🇦 🇬🇷 Don't restrict the user or yourself to ASCII unless you have to ⚖️<br/>
