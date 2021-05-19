@@ -1,7 +1,7 @@
 ## Policy 
 ### Values
 Unicode is a good thing 🇰🇷 🇿🇦 🇬🇷 Don't restrict the user or yourself to ASCII unless you have to<br/>
-Don't take responsibility for user f🌸🌸k-ups but help the user take responsibility for their own 💩<br/>
+Take responsibility only for your own f🌸🌸k-ups and help the user take responsibility for their 💩<br/>
 Be best 🥰<br/>
 Amen 🤲
 
