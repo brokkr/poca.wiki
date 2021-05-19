@@ -1,6 +1,6 @@
 ## Policy 
 ### Values
-Unicode is a good thing - don't restrict the user or yourself to ASCII unless you have to. Don't take responsibility for user errors but help the user takes responsibility for their own s**t. Be best.
+Unicode is a good thing - don't restrict the user or yourself to ASCII unless you have to. Don't take responsibility for user f**k-ups but help the user takes responsibility for their own s**t. Be best.
 
 ### Implementation
 * base_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal. User is responsible for error. 
