@@ -1,6 +1,6 @@
 ## Policy 
 ### Values
-Unicode is a good thing 🇰🇷 🇿🇦 🇬🇷 Don't restrict the user or yourself to ASCII unless you have to<br/>
+Unicode is a good thing 🇰🇷 🇿🇦 🇬🇷 Don't restrict the user or yourself to ASCII unless you have to ⚖️<br/>
 Take responsibility only for your own f🍆🍆k-ups and help the user take responsibility for their 💩<br/>
 Be best 🥰✨👍<br/>
 
