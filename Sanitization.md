@@ -89,7 +89,7 @@ Out[66]: ['🌸 cherry blossom']
 ```
 
 ### poca-subscribe add
-Do we need to do anything other than test whether it is a valid
+Do we need to do anything other than test whether it is a valid url? 
 
 ## Filenames
 * **Status**: Some scrubbing, but random. Lots of potential for filename crashes.
@@ -102,6 +102,9 @@ Do we need to do anything other than test whether it is a valid
 
 ### Redesigned flow
 ...
+
+## Output
+We are not massively overhauling the output for 1.1 (save it for 2.0 if at all). Is the sys.stdout test sufficient? No, not if we count the WSL failure. Is that a special case that we code for? If so there is a solution here: https://www.scivision.dev/python-detect-wsl/
 
 ## Template
 * **Status**: 
