@@ -58,7 +58,7 @@ So sub.title.text can be any value that has passed the xml parser smell test. Th
 * forward slashes: "could not create ...." on linux.
 * *:? etc. on NTFS: "could not create ...." Note that `<` can be used with escapes but is an illegal character on NTFS.
 
-We use whatever the user says to use and report failure.
+We use whatever the user says to use and report failure when creating it.
 
 ### metadata
 * **Status**: Works fine
@@ -106,10 +106,23 @@ The entryinfo package goes through three stages corresponding to the Feed, Combo
    * filters are applied
    * finally, the remaining are max_num limited
 
-`validate` is simple: Find and enclosure, check that there is a valid url. And then for some reason find the filename even though it doesn't impact the validation (the valid value doesn't change even if we find nothing) Note that neither urlparse unquote or basename can really fail (a single character string passes with flying colors)
+`validate` is simple: Find and enclosure, check that there is a valid url. 
 
-`expand` 
+... And then for some reason find the filename even though it doesn't impact the validation (the valid value doesn't change even if we find nothing) Note that neither urlparse unquote or basename can really fail (a single character string passes the parsing with flying colors)
 
+`expand` gathers a number of data from the entryinfo dictionary and makes them more easily available to the rest of the processing. With regards to filename, this is what happens:
+
+1) The filename found in validate is split into a `basename` and an `ext`
+2) `user_vars` is added as a dictionary, containing
+   * original_filename (basename) (twice for some reason?)
+   * subscription title (again, twice)
+   * episode_title (from the feed if any else a "missing" string)
+   * the uid
+   * published date (YYYY-MM-DD)
+3) if rename is called for, `basename` is changed (by sending back and forth the entire dictionary)
+4) is stdout does not use utf-8, `basename`gets encoded as ascii with a flag to ignore errors and decoded (implicitly as utf-8) 🤦 I guess it works, sorta. Anything that doesn't fit into ASCII just gets discarded.
+5) `filename`gets reconstructed by joining `basename`and `ext`.
+6) `abs_path` is created as the joining of `sub_dir` and `filename`
 
 ### Redesigned flow
 ...
