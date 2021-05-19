@@ -1,5 +1,3 @@
-# Sanitization
-
 ## Policy summary
 * base_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal. User is responsible for error. 
 * sub_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal to subscription. User is responsible for error.
