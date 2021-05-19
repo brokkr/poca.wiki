@@ -1,0 +1,74 @@
+# Sanitization
+
+## Policy summary
+* base_dir: Must be unchanging and legal. Errors are fatal. User is responsible for error. FYS.
+* sub_dir: Must be unchanging and legal. Errors are fatal to subscription. User is responsible for error. FYS.
+* filename/rename: 3 attempts at producing legal filename. Errors are not fatal, just results in new attempt. Poca is responsible for handling errors.
+
+## User input
+### poca.xml
+* Status: Not escaping & or < results in a fatal parser error. As do control characters.
+* Ideal: Same as status (though better documentation would be good)
+
+The only escaping that needs to be done in poca.xml is what is necessary to preserve the XML itself. That means that two characters need escaping:
+* `<` or less than - to insert, use the code `&lt;`
+* `&` or ampersand - to insert, use the code `&amp;`
+
+This only applies to entering text into poca.xml. Either character appearing in feeds (where they will also be escaped because feeds are also xml) is nothing to worry about. All other unicode characters with the exception of ascii control characters can be entered or copied in directly. This is valid:
+
+```
+<title>🎞️   &amp; 🍿</title>
+```
+and produces
+```
+drwxrwxr-x 2 mads mads 4,0K May 19 13:07 '🎞️  & 🍿'
+```
+
+### base_dir
+* **Status**: If base_dir contains characters that are filesystem illegal, mkdirs fails for each subscription.
+* **Ideal**: base_dir is recognised as unusable once and fatally
+* **Solution**: Create base_dir, don't wait until subupgrade. 
+* **Policy**: Demand a legal directory name (i.e. don't try to fix).
+
+### metadata
+* **Status**: Works fine
+* **Solution**: Better documentation of behaviour
+
+Any unicode character can be inserted into the metadata of
+ * id2.3 (mutagen using utf-16 encoding)
+ * id2.4 (mutagen using utf-8 encoding)
+ * m4a (mutagen using ??? Only tested with one file and subscription but Nautilus shows it in the audio tab of the file)
+ * Ogg comments (presumably - it's all utf-8, right?)
+
+How well it works on players probably varies.
+
+### sub_dir (title/directory name)
+* **Status**: If sub_dir contains characters that are filesystem illegal, mkdirs fail for that subscription.
+* **Ideal**: As status but better error message. Annoyingly, ntfs-3g (or whatever is handling the mkdir) just replies "Invalid argument" which is next to useless. 
+* **Solution**: Separate FileExistsError and OSError in files.py:110. Better error messages with suggestion that OSErrors are related to illegal characters.
+* **Policy**: As base_dir.
+
+The SubUpdate thread class joins 
+* base_dir (✔️ at this point) and 
+* title of the subscription
+
+to get a sub_dir. 
+
+config.subs() has previously tested that 
+1) the sub has a title element and 
+2) the element has a .text value. 
+
+So sub.title.text can be any value that has passed the xml parser smell test. That means any unicode character, including & and < if the user has used the proper escapes. What about:
+
+* empty strings: no, not in valid_subs
+* all whitespace: no, not in valid_subs
+* ascii control characters: no, causes parser errors.
+
+We use whatever the user says to use and report failure.
+
+### poca-subscribe add
+Do we need to do anything other than test whether it is a valid
+
+## Filename
+
+
