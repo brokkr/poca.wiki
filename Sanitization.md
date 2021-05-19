@@ -32,18 +32,6 @@ drwxrwxr-x 2 mads mads 4,0K May 19 13:07 '🎞️  & 🍿'
 * **Solution**: Create base_dir, don't wait until subupgrade. 
 * **Policy**: Demand a legal directory name (i.e. don't try to fix).
 
-### metadata
-* **Status**: Works fine
-* **Solution**: Better documentation of behaviour
-
-Any unicode character can be inserted into the metadata of
- * id2.3 (mutagen using utf-16 encoding)
- * id2.4 (mutagen using utf-8 encoding)
- * m4a (mutagen using ??? Only tested with one file and subscription but Nautilus shows it in the audio tab of the file)
- * Ogg comments (presumably - it's all utf-8, right?)
-
-How well it works on players probably varies.
-
 ### sub_dir (title/directory name)
 * **Status**: If sub_dir contains characters that are filesystem illegal, mkdirs fail for that subscription.
 * **Ideal**: As status but better error message. Annoyingly, ntfs-3g (or whatever is handling the mkdir) just replies "Invalid argument" which is next to useless. 
@@ -70,9 +58,51 @@ So sub.title.text can be any value that has passed the xml parser smell test. Th
 
 We use whatever the user says to use and report failure.
 
+### metadata
+* **Status**: Works fine
+* **Solution**: Better documentation of behaviour
+
+Any unicode character can be inserted into the metadata of
+ * id2.3 (mutagen using utf-16 encoding)
+ * id2.4 (mutagen using utf-8 encoding)
+ * m4a (mutagen using ??? Only tested with one file and subscription but Nautilus shows it in the audio tab of the file)
+ * Ogg comments (presumably - it's all utf-8, right?)
+
+How well it works on players probably varies.
+
+### filters
+Can there be issues with characters in filters? Regex protected characters? We do tell the user to expect regex... so... we cool? 
+
+Any possible interaction between XML escapes and regex special characters? No... Neither `<` nor `&` have special meaning in regex.
+
+Is Python's `re` good with unicode? All of unicode? Can I search/match an emoji? Yes, apparently:
+
+```
+In [64]: flower_re = re.compile("🌸.+$")
+
+In [65]: text = "This is a 🌸 cherry blossom"
+
+In [66]: flower_re.findall(text)
+Out[66]: ['🌸 cherry blossom']
+```
+
 ### poca-subscribe add
 Do we need to do anything other than test whether it is a valid
 
-## Filename
+## Filenames
+* **Status**: Some scrubbing, but random. Lots of potential for filename crashes.
+* **Ideal**: Filename creation degrades gracefully and gradually until 0% risk of failure.
+* **Solution**: Regardless of rename option, three filename candidates are created for use. 
+* **Policy**: Make it work. Don't hold user responsible for picking legal options that result in weird shit because feeds are unpredictable.
 
+### Current flow
+...
 
+### Redesigned flow
+...
+
+## Template
+* **Status**: 
+* **Ideal**: 
+* **Solution**: 
+* **Policy**: 
