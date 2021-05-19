@@ -1,4 +1,8 @@
-## Policy summary
+## Policy 
+### Values
+Unicode is a good thing - don't restrict the user or yourself to ASCII unless you have to. Don't take responsibility for user errors but help the user takes responsibility for their own s**t. Be best.
+
+### Implementation
 * base_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal. User is responsible for error. 
 * sub_dir: Based solely on user input. Must be unchanging and legal. Errors are fatal to subscription. User is responsible for error.
 * filename/rename: Based partly on user input and partly on feed. 3 attempts at producing legal filename. Errors are not fatal, just results in new attempt. Poca is responsible for handling errors.
