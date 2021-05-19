@@ -106,10 +106,9 @@ The entryinfo package goes through three stages corresponding to the Feed, Combo
    * filters are applied
    * finally, the remaining are max_num limited
 
+`validate` is simple: Find and enclosure, check that there is a valid url. And then for some reason find the filename even though it doesn't impact the validation (the valid value doesn't change even if we find nothing) Note that neither urlparse unquote or basename can really fail (a single character string passes with flying colors)
 
-
-
-The good thing about this process is that we don't waste time 
+`expand` 
 
 
 ### Redesigned flow
