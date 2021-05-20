@@ -141,6 +141,23 @@ The entryinfo package goes through three stages corresponding to the Feed, Combo
 5) New function to generate tuple of four names using a) the original file name and b) a rename section if any exists. The function should generate an ideal filename and then degrade it twice to get options 2 and 3. ~~Option 4 is the uuid. It is to be preferred over falling back on the original filename as that can hypothetically have contained only forbidden characters. Unlikely but...~~
 6) In the download function we generate and set abspath dynamically and return entryinfo with the successful value.
 
+### Fallback
+We include a fallback option: a filename composed of a randomly generated eight byte hexdecimal integer (`uuid.uuid4().hex[:8]`)
+
+I think this is needed because of the possibility that the `restrictive` function reduces the filename to an empty string. Example:
+
+```
+name_base:   表外漢字
+permissive:  表外漢字
+ntfs:        表外漢字
+restrictive: 
+fallback:    6799e898
+```
+
+If we assume a filesystem that only accepts ascii filenames, both permissive and ntfs will fail. Should the internals assume ascii to decode a utf-8 encoded "表外漢字", the very first byte would be e8 which is out of range(128) and so cause an error. If we ignore errors we end up with an empty string which is not a legitimate filename. 
+
+Reducing to 8 characters also helps if a FAT filesystem is mounted using the `msdos` driver. Filenames longer than 8 characters can be used when reading and writing, but anything beyond the 8th is cut off anyway, so 6799e898ABC and 6799e898DEF would be identical.
+
 ## Output
 We are not massively overhauling the output for 1.1 (save it for 2.0 if at all). Is the sys.stdout test sufficient? No, not if we count the WSL failure. Is that a special case that we code for? If so there is a solution here: https://www.scivision.dev/python-detect-wsl/
 
