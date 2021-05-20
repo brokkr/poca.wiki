@@ -154,7 +154,7 @@ restrictive:
 fallback:    6799e898
 ```
 
-If we assume a filesystem that only accepts ascii filenames, both permissive and ntfs will fail. Should the internals assume ascii to decode a utf-8 encoded "表外漢字", the very first byte would be e8 which is out of range(128) and so cause an error. If we ignore errors we end up with an empty string which is not a legitimate filename. 
+If we assume a filesystem that only accepts ascii filenames, both permissive and ntfs will fail. Should the internals assume ascii to decode a utf-8 encoded "表外漢字", the very first byte would be e8 which is out of range(128) and so cause an error. If they ignore errors we end up with an empty string which is not a legitimate filename on any filesystem. 
 
 Reducing to 8 characters also helps if a FAT filesystem is mounted using the `msdos` driver. Filenames longer than 8 characters can be used when reading and writing, but anything beyond the 8th is cut off anyway, so 6799e898ABC and 6799e898DEF would be identical.
 
