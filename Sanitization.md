@@ -141,6 +141,15 @@ The entryinfo package goes through three stages corresponding to the Feed, Combo
 5) New function to generate tuple of four names using a) the original file name and b) a rename section if any exists. The function should generate an ideal filename and then degrade it twice to get options 2 and 3. ~~Option 4 is the uuid. It is to be preferred over falling back on the original filename as that can hypothetically have contained only forbidden characters. Unlikely but...~~
 6) In the download function we generate and set abspath dynamically and return entryinfo with the successful value.
 
+### Example of filename degradation
+
+```
+permissive : 2021-04-21 How did sailors become pirates? (Sea of Thieves).mp3
+ntfs : 2021-04-21 How did sailors become pirates (Sea of Thieves).mp3
+restrictive : 2021-04-21HowdidsailorsbecomepiratesSeaofThieves.mp3
+fallback : 56ea07c0.mp3
+```
+
 ### Fallback
 We include a fallback option: a filename composed of a randomly generated eight byte hexdecimal integer (`uuid.uuid4().hex[:8]`)
 
