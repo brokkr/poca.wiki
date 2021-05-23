@@ -165,7 +165,7 @@ fallback:    6799e898
 
 If we assume a filesystem that only accepts ascii filenames, both permissive and ntfs will fail. Should the internals assume ascii to decode a utf-8 encoded "表外漢字", the very first byte would be e8 which is out of range(128) and so cause an error. If they ignore errors we end up with an empty string which is not a legitimate filename on any filesystem. 
 
-Reducing to 8 characters also helps if a FAT filesystem is mounted using the `msdos` driver. Filenames longer than 8 characters can be used when reading and writing, but anything beyond the 8th is cut off anyway, so 6799e898ABC and 6799e898DEF would be identical.
+~~Reducing to 8 characters also helps if a FAT filesystem is mounted using the `msdos` driver. Filenames longer than 8 characters can be used when reading and writing, but anything beyond the 8th is cut off anyway, so 6799e898ABC and 6799e898DEF would be identical.~~ Bollocks to that, nobody who's on Python 3.x mounts a FAT filesystem using a driver fit for the 1980s. Fallback is used a) fot the above case and b) for autofixing things like acast.com naming all files media.mp3. the fallback option will be prefixed by a date, so files are chronologically alphabetized.
 
 ## Output
 We are not massively overhauling the output for 1.1 (save it for 2.0 if at all). Is the sys.stdout test sufficient? No, not if we count the WSL failure. Is that a special case that we code for? If so there is a solution here: https://www.scivision.dev/python-detect-wsl/
