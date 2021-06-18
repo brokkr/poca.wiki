@@ -6,3 +6,7 @@ The github wiki was an early stage of the documentation that now in resides in r
 ### Notes
 The pages still on the wiki are various documents for use in development.
 
+* Failure Policy: What does a failure at any given level and severity warrant? 
+* Sanitization: An effort to review i/o and related character set issues
+* WantedIndex: An explanation of a curious design choice
+
