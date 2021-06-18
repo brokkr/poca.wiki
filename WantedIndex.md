@@ -35,13 +35,3 @@ Some things should be (ought to be) done differently but will not be changed par
 * Figure out the correct way to pass on Errors, don't create your own custom solution.
 * Think modules independently of your own use. Can we make APIs that are clean and intuitive? Modules that are potentially useful to others.
 * Conventions, conventions, conventions.
-
-## Far out ideas
-See Issues with the enhancement tag for list of _planned_ features in future releases (whether or not they will actually happen is still debatable :-)
-* Web service with frontend: Use Firefox's share functionality to share a feed page with poca and it will add the feed to you subscriptions, filling in the blanks with defaults.
-* Making it work with other kinds of media, e.g. images from unsplash for wallpaper switching. 
-* CLI argument to only update named feed(s)
-* Option to download via TOR/proxy? (http://stackoverflow.com/a/2015649)
-* Can max_mb be reimplemented? Using reduce?
-* Should we insert a routine that purges deleted entries no longer in the feed?
-
